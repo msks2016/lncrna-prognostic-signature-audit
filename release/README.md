@@ -245,7 +245,7 @@ and the figures. They are copied unmodified with their original paths and checks
 in release/R/auxiliary/MANIFEST.csv. run_all.R alone does not regenerate every
 table; the auxiliary scripts must be run afterwards.
 
-## Recovered mapping in Script 11 (6 December 2026)
+## Signature benchmark in Script 11 (fixed 6 December 2026; reproduces 94.4%)
 
 Script 11 had two defects, both fixed here:
 
@@ -266,28 +266,3 @@ With this rule Script 11 writes 71 signatures, 67 of which replicate in the
 split-half test (94.4%), and 70 of 71 in-sample (98.6%). The table is
 byte-identical to the frozen 11_corrected_signature_benchmark.csv
 (sha256 82f7d429...).
-
-## Auxiliary scripts
-
-release/R/ contains the 15 primary pipeline scripts driven by run_all.R, plus
-release/R/auxiliary/, which holds the 51 scripts that produced the clustered
-confidence intervals, the Firth models, the CPTAC calibration, the LUSC comparison
-and the figures. They are copied unmodified with their original paths and checksummed
-in release/R/auxiliary/MANIFEST.csv. run_all.R alone does not regenerate every
-table; the auxiliary scripts must be run afterwards.
-
-## Known issue in Script 11 (fixed 6 December 2026)
-
-Two defects were found and fixed here:
-
-1. fwrite(SR, ...) failed because SR is a matrix; it now uses as.data.frame().
-2. The signature filter intersected member gene symbols with a pool of Ensembl
-   IDs, so every signature was skipped and the table was empty. Members are now
-   mapped through the GENCODE gene_name and the v22 old-name map first.
-
-After both fixes the script writes 61 signatures, of which 57 replicate in the
-split-half test (93.4%). The frozen table in results/ has 71 signatures and 67
-replicates (94.4%). The ten extra signatures were admitted by a member-mapping
-step that was present in the original analysis and is not in this release; their
-coverage is 0.20-0.57 against the 0.60 threshold used here. Until that mapping is
-recovered, the figure this release reproduces is 93.4%, not 94.4%.
