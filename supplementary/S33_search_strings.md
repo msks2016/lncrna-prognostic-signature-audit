@@ -10,7 +10,12 @@
 
 Limiters: none (no date, language or document-type limit). The counts reported in the manuscript (1,079 records; 650 duplicates removed; 429 unique records) are those of the 14-15 November 2026 re-execution. An update search on 29 December 2026 returned no new eligible signature.
 
-## Strings (as executed)
+## Provenance of the strings
+
+- PubMed: the string below is the one in the archived search script (release/R/10A_published_signatures_collect.R), and the 17 October 2026 search returned 319 records.
+- Scopus and Web of Science: the original query strings and exports were not archived. The strings below were reconstructed from the same three concept blocks as the PubMed string (field tags TITLE-ABS-KEY and TS) and re-executed on 15 November 2026; they returned 376 and 384 records, the yields recorded for the search. They are therefore reported as reconstructed and re-executed strings, not as verbatim copies of the original queries.
+
+## Strings
 
 PubMed:
 
@@ -28,4 +33,4 @@ Web of Science Core Collection (Advanced search, topic field):
 
 Inclusion: original research; LUAD-specific; a prognostic score or model built from at least two named lncRNAs; member transcripts identifiable from the paper or its supplementary material.
 
-Exclusion (counts after full-text assessment, Fig. 1): no prognostic lncRNA signature (n = 51); not an lncRNA-only signature (n = 47); not LUAD-specific or other disease (n = 47); review, database, notice or duplicate (n = 24); signature list not available (n = 6); conference abstract only (n = 4); fewer than two lncRNAs mapped (n = 1).
+Exclusion after full-text assessment (total 179; Fig. 1): no prognostic lncRNA signature (n = 51); not an lncRNA-only signature (n = 47); not LUAD-specific or other disease (n = 47); review, database, notice or duplicate (n = 24); signature list not available (n = 6); conference abstract only (n = 4). These sum to 179. Of the 243 included signatures, 242 were analysable: one signature mapped to fewer than two lncRNAs. That signature accounts for the difference between the 243 included and 242 analysed signatures and is not an exclusion reason.
