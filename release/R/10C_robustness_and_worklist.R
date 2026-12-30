@@ -429,7 +429,7 @@ write.csv(R, file.path(out_dir, "10c_lncRNA_replication_three_rules.csv"), row.n
 
 w  <- R$n_signatures
 low <- grepl("^1 ", R$status_10B)
-rules <- data.frame(rule = c("A strict (Script 06)", "B moderate", "C lenient"),
+rules <- data.frame(rule = c("A strict (FDR < 0.05, all cohorts agree)", "B moderate", "C lenient"),
   lncRNAs = c(sum(R$rule_A_strict), sum(R$rule_B_moderate), sum(R$rule_C_lenient)),
   share_of_uses = c(sum(w[R$rule_A_strict]), sum(w[R$rule_B_moderate]), sum(w[R$rule_C_lenient])) / sum(w))
 

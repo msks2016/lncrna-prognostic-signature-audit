@@ -250,11 +250,11 @@ enrich <- function(flag, sub) {
   data.frame(published_n = sum(pub), published_rate = mean(f[pub]), other_n = sum(!pub), other_rate = mean(f[!pub]),
              odds_ratio = unname(ft$estimate), p = ft$p.value)
 }
-rules <- list("A strict (Script 06)" = U$rule_A, "B pooled, includes TCGA" = U$rule_B,
+rules <- list("A strict (FDR < 0.05, all cohorts agree)" = U$rule_A, "B pooled, includes TCGA" = U$rule_B,
               "C lenient" = U$rule_C, "Independent: TCGA + pooled CPTAC/GEO" = U$independent)
 subs  <- list(expressed = U$expressed, low = !U$expressed, all = rep(TRUE, nrow(U)))
 grid  <- expand.grid(rule = names(rules), class = names(subs), stringsAsFactors = FALSE)
-grid  <- grid[!(grid$rule == "A strict (Script 06)" & grid$class != "expressed"), ]
+grid  <- grid[!(grid$rule == "A strict (FDR < 0.05, all cohorts agree)" & grid$class != "expressed"), ]
 D1 <- do.call(rbind, lapply(seq_len(nrow(grid)), function(i) cbind(grid[i, ], enrich(rules[[grid$rule[i]]], subs[[grid$class[i]]]))))
 rownames(D1) <- NULL
 write.csv(D1, file.path(out_dir, "10d_published_vs_background.csv"), row.names = FALSE)

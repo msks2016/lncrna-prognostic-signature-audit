@@ -10,7 +10,8 @@ theme_slide <- function(base=16) theme_minimal(base_size=base) +
         plot.margin=margin(10,20,10,10))
 save_fig <- function(p, name, w=10, h=6) {
   ggsave(file.path(out, paste0(name,".png")), p, width=w, height=h, dpi=220, bg="white")
-  ggsave(file.path(out, paste0(name,".pdf")), p, width=w, height=h, bg="white")
+  quartz(type="pdf", file=file.path(out, paste0(name,".pdf")), width=w, height=h)
+  print(p); dev.off()
 }
 BLUE <- "#1F4E79"; RED <- "#C00000"; GREY <- "#8C8C8C"; ORANGE <- "#C55A11"; GREEN <- "#2E7D32"
 
@@ -99,13 +100,13 @@ sv <- data.frame(m=c("Testable in all\nthree cohorts","Exceed the 95th\npercenti
 sv$m <- factor(sv$m, levels=sv$m)
 p6 <- ggplot(sv, aes(m, v)) + geom_col(fill=BLUE, width=0.55) +
   geom_errorbar(aes(ymin=lo, ymax=hi), width=0.12, colour="grey25", linewidth=0.9) +
-  geom_text(aes(label=sprintf("%.1f%%\n(%s)", v, lab)), vjust=-0.35, size=5, lineheight=0.9) +
+  geom_text(aes(y=hi+2.5, label=sprintf("%.1f%%\n(%s)", v, lab)), vjust=0, size=5, lineheight=0.9) +
   labs(title="What the literature actually delivers", subtitle="95% confidence intervals (Wilson)",
-       x=NULL, y="Signatures (%)") + theme_slide() + ylim(0,50)
+       x=NULL, y="Signatures (%)") + theme_slide() + ylim(0,55)
 save_fig(p6, "fig6_survives", 9.5, 5.6)
 
 ## 7. publication status forest
-f1 <- data.frame(lab="Published vs never-published\n(1,175 TCGA-significant lncRNAs)", or=1.19, lo=0.85, hi=1.67)
+f1 <- data.frame(lab="Published vs never-published\n(1175 TCGA-significant lncRNAs)", or=1.19, lo=0.85, hi=1.67)
 p7 <- ggplot(f1, aes(or, lab)) + geom_vline(xintercept=1, linetype="dashed", colour=GREY) +
   geom_errorbarh(aes(xmin=lo, xmax=hi), height=0.12, linewidth=1.1, colour=BLUE) +
   geom_point(size=5, colour=BLUE) +
@@ -138,8 +139,9 @@ R <- fread("supplementary/S14_reporting_appraisal_scored.csv")
 R[, score := as.numeric(rob_score_0_6)]
 p9 <- ggplot(R[is.finite(score)], aes(score)) + geom_histogram(binwidth=0.5, fill=BLUE, colour="white") +
   geom_vline(xintercept=median(R$score, na.rm=TRUE), linetype="dashed", colour=RED) +
-  annotate("text", x=median(R$score, na.rm=TRUE)+0.15, y=Inf, vjust=1.8, hjust=0,
+  annotate("text", x=median(R$score, na.rm=TRUE)+0.15, y=max(table(R$score), na.rm=TRUE)*1.12, vjust=0, hjust=0,
            label=sprintf("median %.1f / 6", median(R$score, na.rm=TRUE)), colour=RED, size=4.6) +
+  scale_y_continuous(expand=expansion(mult=c(0,0.22))) +
   labs(title="Reporting quality was modest",
        subtitle="Six items adapted from QUIPS/REMARK; 243 signatures",
        x="Score (0-6)", y="Signatures") + theme_slide()
