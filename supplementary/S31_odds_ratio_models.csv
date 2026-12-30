@@ -1,0 +1,11 @@
+analysis,model,outcome,definition,n,events,covariates,method,OR,ci_low,ci_high,p,note
+Inclusion vs replication,Fisher exact (crude),External replication,TCGA-significant transcripts,1175,203,none,fisher.test,1.68,1.22,2.31,0.0010,Published 22.1% (96/434) vs never published 14.4% (107/741); Fig. 5a
+Inclusion vs replication,Logistic regression (adjusted),External replication,TCGA-significant transcripts,1175,203,|TCGA z| and log2(median TPM + 0.01),glm(family=binomial),1.19,0.85,1.67,0.31,Adjusted for TCGA effect size and expression level; Fig. 5a
+Prior external validation,Firth penalised logistic (unadjusted),External replication,"Main, strict public-LUAD rule",59,41,none,logistf,9.18,2.00,88.55,0.0026,Replication 94.7% (18/19) vs 57.5% (23/40)
+Prior external validation,Firth penalised logistic (unadjusted),External replication,"S1, strict public-LUAD rule",212,132,none,logistf,2.95,1.50,6.14,0.0014,Replication 79.3% (46/58) vs 55.8% (86/154)
+Prior external validation,Firth penalised logistic (unadjusted),External replication,"Main, text-mined any-external flag",61,43,none,logistf,4.79,1.27,26.31,0.0187,Replication 90.0% (18/20) vs 61.0% (25/41)
+Prior external validation,Firth penalised logistic (adjusted for size),External replication,"Main, text-mined any-external flag",61,43,signature size (n_members),logistf,4.42,1.12,24.98,0.033,Adjusted for signature size (n_members); the size term was not the focus of this sensitivity analysis
+Prior external validation,Cluster bootstrap of the Firth fit,External replication,"Main, text-mined any-external flag",61,43,"resampled by paper (400 replicates, seed 2026)",bootstrap,4.79,1.45,31.61,,"2.5th-97.5th percentile of OR; lower bound > 1 in 62.5% of fits; 2 shared-lncRNA components, largest holds 60 of 61 signatures"
+Prior external validation,Model-free risk difference,External replication,"Main, strict public-LUAD rule",59,41,19 vs 40 transcripts,bootstrap,37.2 pp,18.9,55.0,,5000 bootstrap replicates
+Prior external validation,Model-free risk difference,External replication,"S1, strict public-LUAD rule",212,132,58 vs 154 transcripts,bootstrap,23.5 pp,9.7,36.2,,5000 bootstrap replicates
+Prior external validation,Model-free risk difference,External replication,"Main, text-mined any-external flag",61,43,20 vs 41 transcripts,bootstrap,29.0 pp,6.9,48.7,,5000 bootstrap replicates

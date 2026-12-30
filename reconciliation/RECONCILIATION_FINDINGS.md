@@ -166,39 +166,9 @@ the empty table is a defect or an artefact of contention.
 Also for the README: with --keep-going, the driver can occupy a machine for
 many hours rather than failing fast.
 
-## Finding R-9 — resolved: the signature branch never matched its own names
+## Findings R-9 and R-10 — resolved and superseded
 
-Script 11 filters each signature with:
-
-    mem <- intersect(trimws(sigl[[i]]), pool)
-
-but pool is a vector of Ensembl IDs and the member lists in
-10b_signature_rescoring.csv are gene symbols. The intersection is empty for all
-242 signatures, so every one is skipped and SR has zero rows. A diagnostic run
-with a skip counter confirmed it: 242 skips, all with mem=0.
-
-Fix applied: map the symbols through the GENCODE gene_name and through the v22
-old-name map before intersecting.
-
-## Finding R-10 — with the branch fixed, the table is 61 rows, not 71
-
-After the mapping fix the script produces 61 signatures and 57 replicate
-(93.4%). The frozen table has 71 and 67 replicate (94.4%). All 61 regenerated
-signatures are present in the frozen table; 10 exist only in the frozen one.
-
-Those 10 were excluded by the coverage rule, at 0.20 to 0.57, against a
-threshold of 0.60. Their k values in the frozen table are larger than any
-mapping I can build from the release: PMID 36627319 has k=23 frozen and 15
-resolved here, PMID 35768485 has 29 against 19. The frozen run therefore
-resolved more member names than the released code can.
-
-Conclusion: the 71-row table was produced with a member-mapping step that is
-not in the released script. The reproducible figure from the release is 93.4%
-(57/61), not 94.4% (67/71).
-
-Recommendation: either recover the original mapping and add it to the release,
-or report 93.4% with the coding rule stated. Do not report 94.4% from the
-current archive.
+The intermediate, incomplete benchmark obtained before the coverage rule was recovered has been superseded. Script 11 now implements the rule and reproduces the frozen 71-row table byte-identically (section below; see also RESOLUTION_2026-12-30.md). No intermediate value is used in the manuscript.
 
 ## RESOLVED — recovery from the October archive (6 December 2026, 13:15)
 

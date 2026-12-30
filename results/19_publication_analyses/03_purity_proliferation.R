@@ -32,28 +32,21 @@ hi <- !is.na(purity) & purity >= 0.7
 cat("high-purity tumours (>=0.7):", sum(hi), "\n")
 med_hi <- apply(X[idx, hi, drop=FALSE], 1, median, na.rm=TRUE); names(med_hi) <- pub
 
-# purity-adjusted: residual on purity, at mean purity
-adj <- function(y, x) {
-  ok <- is.finite(y) & is.finite(x)
-  if (sum(ok) < 30 || sd(x[ok]) == 0) return(y)
-  fit <- lm(y[ok] ~ x[ok])
-  as.numeric(coef(fit)[1] + coef(fit)[2] * mean(x, na.rm=TRUE))
+# Covariate adjustment: for each gene, regress log2(TPM+1) on the covariate across
+# tumours, subtract the fitted slope effect from every tumour (adjusting all tumours
+# to the mean covariate), take the median of the adjusted values, and back-transform.
+# NOTE: the previous version returned intercept + slope*mean(x), which for OLS with an
+# intercept equals mean(y) exactly and therefore adjusted nothing.
+adj_median <- function(y, x) {
+  ly <- log2(y + 1)
+  ok <- is.finite(ly) & is.finite(x)
+  if (sum(ok) < 30 || sd(x[ok]) == 0) return(NA_real_)
+  b <- coef(lm(ly[ok] ~ x[ok]))[2]
+  ya <- ly[ok] - b * (x[ok] - mean(x[ok]))
+  2^median(ya, na.rm=TRUE) - 1
 }
-med_padj <- apply(X[idx, , drop=FALSE], 1, function(y) {
-  ly <- log2(y + 1)
-  v <- adj(ly, purity)
-  if (is.null(v) || !is.finite(v)) return(NA_real_)
-  2^v - 1
-})
-names(med_padj) <- pub
-
-med_prolif <- apply(X[idx, , drop=FALSE], 1, function(y) {
-  ly <- log2(y + 1)
-  v <- adj(ly, prolif)
-  if (is.null(v) || !is.finite(v)) return(NA_real_)
-  2^v - 1
-})
-names(med_prolif) <- pub
+med_padj <- apply(X[idx, , drop=FALSE], 1, function(y) adj_median(y, purity)); names(med_padj) <- pub
+med_prolif <- apply(X[idx, , drop=FALSE], 1, function(y) adj_median(y, prolif)); names(med_prolif) <- pub
 
 lowrate <- function(m) 100 * mean(m[u] < 1, na.rm=TRUE)
 out <- data.table(

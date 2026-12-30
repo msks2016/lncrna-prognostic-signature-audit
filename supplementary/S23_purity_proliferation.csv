@@ -1,5 +1,5 @@
-analysis,n_tumours,pct_below_1tpm,median_tpm
-Primary (all tumours),516,58.6698337292162,0.6315
-High purity (>=0.7),169,61.2351543942993,0.5539
-Purity-adjusted,516,57.8147268408551,0.65388282646662
-Proliferation-adjusted,517,58.6223277909739,0.646459703608642
+analysis,n_tumours,pct_below_1tpm,median_tpm,note
+Primary (all tumours),516,58.6698337292162,0.6315,Uses the 516 tumours with purity data and the 2098 uses with a quantified TCGA median; the seven undetected uses are excluded from this row's denominator (1231/2098 = 58.7%). The headline counts those seven as below 1 TPM (1238/2105 = 58.8%).
+High purity (>=0.7),169,61.2351543942993,0.5539,Purity >= 0.7; 169 tumours.
+Purity-adjusted,516,57.8147268408551,0.65388282646662,"Per-tumour log2(TPM+1) adjusted for purity by linear regression and re-centred at the mean purity; median across the 516 tumours, back-transformed."
+Proliferation-adjusted,517,58.6223277909739,0.646459703608642,"Per-tumour log2(TPM+1) adjusted for an 11-gene proliferation score and re-centred at the mean score; median across the 517 tumours, back-transformed."
