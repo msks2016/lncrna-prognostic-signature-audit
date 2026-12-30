@@ -2,8 +2,9 @@
 
 ## DOI and URL
 - Code repository (GitHub): https://github.com/msks2016/lncrna-prognostic-signature-audit
-- Zenodo DOI: 10.5281/zenodo.25779975
-- Repository URL: https://doi.org/10.5281/zenodo.25779975
+- Zenodo concept DOI (resolves to the latest version): 10.5281/zenodo.25779974
+- Version DOI (V101): 10.5281/zenodo.25779975
+- Repository URL: https://doi.org/10.5281/zenodo.25779974
 
 ## What this deposit contains
 Computational audit of 243 published lung adenocarcinoma (LUAD) long noncoding RNA (lncRNA) prognostic
