@@ -23,11 +23,11 @@ contact:
     affiliation: "Lab of ncRNA and Cancer, School of Life Sciences, Shanghai University, 99 Shangda Road, Baoshan District, Shanghai 200444, China"
     orcid: "https://orcid.org/0009-0009-9790-6688"
 version: "1.0.0"
-doi: "[INSERT ZENODO DOI HERE]"
+doi: "10.5281/zenodo.25779975"
 repository-code: "https://github.com/msks2016/lncrna-prognostic-signature-audit"
 date-released: "2026-12-30"
 license: MIT
-url: "[INSERT ZENODO URL HERE]"
+url: "https://doi.org/10.5281/zenodo.25779975"
 keywords:
   - long noncoding RNA
   - lung adenocarcinoma
