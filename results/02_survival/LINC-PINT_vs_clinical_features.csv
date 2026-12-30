@@ -1,0 +1,5 @@
+"feature","groups","p"
+"stage","I: n=276, median=1.53 | II: n=122, median=1.54 | III: n=85, median=1.42 | IV: n=26, median=1.71",0.193516227750474
+"stage2","I-II: n=398, median=1.53 | III-IV: n=111, median=1.48",0.459512342245105
+"sex","female: n=278, median=1.50 | male: n=239, median=1.53",0.463149796462766
+"smoking","never: n=75, median=1.42 | ever: n=428, median=1.56",0.00478767062084968

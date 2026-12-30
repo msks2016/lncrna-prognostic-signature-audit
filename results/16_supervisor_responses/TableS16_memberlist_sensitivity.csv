@@ -1,0 +1,4 @@
+subset,signatures,uses,pct_below_1tpm,pct_clean,testable,pct_testable,beats_random,pct_beats
+All signatures,242,2105,58.8,9.5,61,25.2,17,27.9
+Full-text-verified member lists only,89,903,59.4,7.8,18,20.2,4,22.2
+Abstract-derived member lists only,153,1202,58.4,10.9,43,28.1,13,30.2

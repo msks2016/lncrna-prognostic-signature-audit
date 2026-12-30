@@ -1,0 +1,4 @@
+"analysis","testable","TCGA_significant","replicates_externally","beats_95pct_random","random_TCGA_significant","random_replicates_externally","median_ext_z_published","median_ext_z_random"
+"10B main (60% coverage, expressed only, CPTAC+GEO)",61,0.983606557377049,0.704918032786885,0.278688524590164,NA,NA,2.45854548980188,NA
+"S1 50% coverage, low-expressed allowed, CPTAC+GEO",228,0.982456140350877,0.605263157894737,0.25,0.9217,0.4815,2.25224870144374,1.90336871389685
+"S2 50% coverage, low-expressed allowed, CPTAC only",240,0.983333333333333,0.516666666666667,0.125,0.935923076923077,0.414846153846154,1.97930271290723,1.75999558726913

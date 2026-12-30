@@ -1,0 +1,22 @@
+Parse check (Rscript -e 'invisible(parse(file=...))')
+R: R version 4.6.1 (2026-06-24)
+Date: 2026-11-14 15:55:26 CST
+Working tree: /Users/apple/Desktop/DSH/MHENCR
+----------------------------------------------------------------------
+OK    release/R/01_TCGA_LINC-PINT_paired_analysis.R
+OK    release/R/02_TCGA_LINC-PINT_survival_cox.R
+OK    release/R/03_TCGA_miR-135b_axis.R
+OK    release/R/04_TCGA_lncRNA_rescreen.R
+OK    release/R/05_lncRNA_validation_and_choice.R
+OK    release/R/06_three_cohort_lncRNA_meta_screen.R
+OK    release/R/08_final_lncRNA_selection.R
+OK    release/R/09_MHENCR_biology.R
+OK    release/R/10A_published_signatures_collect.R
+OK    release/R/10B_published_signatures_retest.R
+OK    release/R/10C_robustness_and_worklist.R
+OK    release/R/10D_background_and_matched_null.R
+OK    release/R/10E_final_statistics_and_figures.R
+OK    release/R/11_corrections_rerun.R
+OK    release/run_all.R
+----------------------------------------------------------------------
+SUMMARY: 15 OK, 0 failed

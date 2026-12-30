@@ -1,0 +1,6 @@
+group,n,pct_below_1tpm,median_tpm
+Published lncRNA signature members (uses),2105,58.8,0.63
+Published lncRNAs (unique),912,68.0662983425414,0.3972
+Published lncRNAs measured in three cohorts,787,63.2782719186785,0.5427
+All protein-coding genes,17358,22.7733609862887,9.0185
+Prognostic protein-coding genes (TCGA p<0.05),4134,16.715045960329,13.01135

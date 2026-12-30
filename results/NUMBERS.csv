@@ -1,0 +1,47 @@
+metric,value,unit,source
+signatures_included,243,count,10c_extraction_accuracy.csv
+signatures_analysable,242,count,10b_signature_rescoring.csv
+distinct_lncrnas,912,count,10b_published_lncRNA_status.csv
+uses,2105,count,10b_published_lncRNA_status.csv
+member_list_verified_fulltext,89 (36.8%),n (%),S19
+member_list_from_abstract,123 (50.8%),n (%),S19
+reporting_item_I1_yes,46 (18.9%),n (%),S14
+uses_below_1tpm,58.8 (54.7-63.8),% (95% CI clustered),S17
+uses_below_1tpm_naive,58.8 (56.7-60.9),% (95% CI naive),S17
+uses_clean_replication,9.5 (3.9-15.6),% (95% CI clustered),S17
+uses_below_0.1tpm,19.2,%,S18
+uses_below_0.5tpm,44.1,%,S18
+uses_below_5tpm,94.3,%,S18
+signatures_testable,"61 (25.2%, 20.2-31.0)","n (%, Wilson CI)",S17
+signatures_exceed_95th_percentile,27.9 (18.2-40.2),% (Wilson CI),S17
+signatures_exceed_95th_fulltext_only,22.2 (9.0-45.2),% (Wilson CI),S17
+published_vs_never_OR,"1.19 (0.85-1.67), p=0.31",OR (95% CI),10d_published_given_TCGA_significance.csv
+extval_Main_strict_firth,"9.18 (2.00-88.55), p=0.0026",OR (95% CI),17_firth
+extval_S1_strict_firth,"2.95 (1.50-6.14), p=0.0014",OR (95% CI),17_firth
+extval_Main_textmined_firth,"4.79 (1.27-26.31), p=0.0187",OR (95% CI),17_firth
+extval_crude_diff_S1,23.5 pp (9.7-36.2),percentage points,17_firth
+mhencr_TCGA_HR,"0.806 (0.697-0.933), p=0.0039",HR (95% CI),RESULTS_MASTER 8
+mhencr_external_only_HR,"0.774 (0.634-0.943), p=0.011",HR (95% CI),S10
+lusc_HR,"0.963 (0.833-1.112), p=0.60",HR (95% CI),results/15_lusc
+member_list_abstract_combined,123 (50.8%),n (%),S19
+member_list_no_fulltext,30 (12.4%),n (%),S19
+extval_Main_firth_adjusted_size,"4.42 (1.12-24.98), p=0.033",OR (95% CI),17_firth
+extval_cluster_boot_by_paper,OR 2.5-97.5% 1.45-31.61; lower bound >1 in 62.5% of fits,bootstrap,17_firth
+extval_shared_lncRNA_components,2 components; largest holds 60 of 61 signatures,count,17_firth
+size_vs_replication,"Q1 50.0%, Q2 66.7%, Q3 73.3%, Q4 93.3%; linear p=0.022, quadratic p=0.443",%,17_firth
+records_identified,1076,count,10A
+fulltexts_screened,429,count,10C
+to_main_n,59,count,10E
+to_textmined_n,61,count,10B
+to_s1_n,212,count,10E
+to_main_rates,94.7 vs 57.5,%,10E
+to_s1_rates,79.3 vs 55.8,%,10E
+to_textmined_rates,90.0 vs 61.0,%,10B
+to_or_range,2.95 to 9.18,OR,17_firth
+cluster_lncrna_ci,52.7-64.8,%,S17
+cluster_signature_ci,55.6-61.9,%,S17
+cluster_twoway_ci,53.2-64.7,%,S17
+cluster_bca_ci,54.4-63.6,%,S17
+s1_or_ml,"3.03 (1.43-6.76), p=0.0015",OR (95% CI),10E
+main_or_ml,12.86 (1.69-584.5) quasi-separated,OR (95% CI),10E
+textmined_or_ml,5.62 (1.10-56.4),OR (95% CI),10B

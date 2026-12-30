@@ -1,0 +1,5 @@
+threshold_tpm,n_below_primary,n_primary,share_primary_pct,n_below_completecase,n_completecase,share_completecase_pct
+0.1,409,2105,19.4,402,2098,19.2
+0.5,932,2105,44.3,925,2098,44.1
+1,1238,2105,58.8,1231,2098,58.7
+5,1986,2105,94.3,1979,2098,94.3

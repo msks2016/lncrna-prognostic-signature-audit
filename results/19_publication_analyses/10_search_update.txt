@@ -1,0 +1,9 @@
+Search update, 29 December 2026
+
+A PubMed search for records published 15 November - 29 December 2026 was run on 29 December 2026.
+Query: ("lung adenocarcinoma"[Title/Abstract] OR LUAD[Title/Abstract]) AND (lncRNA OR long non-coding RNA OR long noncoding RNA) AND (signature OR risk score OR prognostic model OR nomogram OR prognostic) AND 2026/11/15:2026/12/31[dp]
+
+Result: 1 record (PMID 43189671, "NRAV, a cancer-testis lncRNA, promotes LUAD progression...", Front Pharmacol 2026). It reports a mechanistic study, not a prognostic signature.
+A broader query without the signature terms returned 5 records; none reported a new LUAD lncRNA prognostic signature.
+
+Conclusion: the corpus (243 signatures) is unchanged by the update.

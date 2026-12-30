@@ -1,0 +1,20 @@
+tumours: 517 | with survival: 503 | events: 182 
+Warning message:
+In coxph.fit(X, Y, istrat, offset, init, control, weights = weights,  :
+  Loglik converged before variable  1 ; coefficient may be infinite. 
+published lncRNAs below 1 TPM: 68.1% | measurable pool: 787 below 1 TPM: 63.3% 
+                                           group     n pct_below_1tpm
+                                          <char> <int>          <num>
+1:     Published lncRNA signature members (uses)  2105       58.67493
+2:                    Published lncRNAs (unique)   912       68.06630
+3:          Measured lncRNAs (three-cohort pool)   787       63.27827
+4:                      All protein-coding genes 17358       22.77336
+5: Prognostic protein-coding genes (TCGA p<0.05)  4134       16.71505
+   median_tpm
+        <num>
+1:    0.63150
+2:    0.39720
+3:    0.54270
+4:    9.01850
+5:   13.01135
+EXIT=0

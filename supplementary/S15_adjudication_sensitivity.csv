@@ -1,0 +1,6 @@
+quantity,primary,sensitivity,delta
+analysable signatures,242,245,+3
+distinct published lncRNAs,912,930,+18
+uses (lncRNA x signature),"2,105","2,143",+38
+uses below 1 TPM,"1,238","1,254",+16
+share below 1 TPM,58.8%,58.5%,-0.30 pp

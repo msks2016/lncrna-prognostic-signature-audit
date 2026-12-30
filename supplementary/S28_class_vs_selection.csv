@@ -1,0 +1,5 @@
+comparison,pct_below_1tpm
+Observed signature uses,58.8285033365
+Random draw from measured lncRNAs (size-matched),63.2572921615202
+Random draw from coding genes (size-matched),22.7733609862887
+Prognostic coding genes (TCGA p<0.05),16.715045960329

@@ -1,0 +1,430 @@
+"pmid","priority","status","n_auto","n_manual","overlap","precision","recall","exact"
+"41087642","1 testable signature","included",3,3,3,1,1,TRUE
+"41220401","1 testable signature","included",4,4,4,1,1,TRUE
+"41367062","1 testable signature","out_of_scope",2,0,0,0,NA,FALSE
+"41987005","1 testable signature","included",5,10,1,0.2,0.1,FALSE
+"42338005","1 testable signature","out_of_scope",4,0,0,0,NA,FALSE
+"40104741","1 testable signature","included",6,6,6,1,1,TRUE
+"40228246","1 testable signature","included",14,14,14,1,1,TRUE
+"40264452","1 testable signature","included",5,5,5,1,1,TRUE
+"41048653","1 testable signature","included",3,7,3,1,0.428571428571429,FALSE
+"38409243","1 testable signature","included",5,5,5,1,1,TRUE
+"38750474","1 testable signature","out_of_scope",5,0,0,0,NA,FALSE
+"38771129","1 testable signature","included",2,5,2,1,0.4,FALSE
+"38811828","1 testable signature","included",2,9,2,1,0.222222222222222,FALSE
+"38849442","1 testable signature","included",2,27,2,1,0.0740740740740741,FALSE
+"38862217","1 testable signature","included",5,5,5,1,1,TRUE
+"38914679","1 testable signature","included",5,5,5,1,1,TRUE
+"39170273","1 testable signature","included",6,6,6,1,1,TRUE
+"39187946","1 testable signature","included",15,15,15,1,1,TRUE
+"39431755","1 testable signature","included",5,5,5,1,1,TRUE
+"36895935","1 testable signature","included",10,10,10,1,1,TRUE
+"36999053","1 testable signature","included",4,4,4,1,1,TRUE
+"37029420","1 testable signature","included",10,6,6,0.6,1,FALSE
+"37197549","1 testable signature","included",9,9,9,1,1,TRUE
+"37213476","1 testable signature","included",3,5,3,1,0.6,FALSE
+"37566767","1 testable signature","included",3,2,2,0.666666666666667,1,FALSE
+"37572440","1 testable signature","out_of_scope",5,0,0,0,NA,FALSE
+"37670938","1 testable signature","included",6,6,6,1,1,TRUE
+"37965055","1 testable signature","out_of_scope",3,0,0,0,NA,FALSE
+"34866362","1 testable signature","included",3,5,3,1,0.6,FALSE
+"35261881","1 testable signature","included",7,7,7,1,1,TRUE
+"35372012","1 testable signature","included",5,5,5,1,1,TRUE
+"35410586","1 testable signature","out_of_scope",3,0,0,0,NA,FALSE
+"35422758","1 testable signature","included",9,14,9,1,0.642857142857143,FALSE
+"35476781","1 testable signature","included",9,9,9,1,1,TRUE
+"35561270","1 testable signature","included",3,3,3,1,1,TRUE
+"35562727","1 testable signature","included",13,14,13,1,0.928571428571429,FALSE
+"35600050","1 testable signature","included",2,2,2,1,1,TRUE
+"35769997","1 testable signature","included",3,3,3,1,1,TRUE
+"35928454","1 testable signature","included",3,3,3,1,1,TRUE
+"36034461","1 testable signature","included",5,5,5,1,1,TRUE
+"36105077","1 testable signature","included",12,12,12,1,1,TRUE
+"36159965","1 testable signature","included",5,13,5,1,0.384615384615385,FALSE
+"36268280","1 testable signature","out_of_scope",6,0,0,0,NA,FALSE
+"36387240","1 testable signature","included",4,4,4,1,1,TRUE
+"36406130","1 testable signature","included",7,8,7,1,0.875,FALSE
+"36494419","1 testable signature","out_of_scope",5,0,0,0,NA,FALSE
+"33324975","1 testable signature","included",5,5,5,1,1,TRUE
+"33717544","1 testable signature","included",15,15,15,1,1,TRUE
+"33771173","1 testable signature","included",5,5,5,1,1,TRUE
+"33968781","1 testable signature","included",3,4,3,1,0.75,FALSE
+"33987935","1 testable signature","included",8,8,8,1,1,TRUE
+"34149807","1 testable signature","out_of_scope",2,0,0,0,NA,FALSE
+"34217273","1 testable signature","included",7,7,7,1,1,TRUE
+"34226539","1 testable signature","out_of_scope",3,0,0,0,NA,FALSE
+"34268304","1 testable signature","included",12,12,12,1,1,TRUE
+"34312372","1 testable signature","included",5,5,5,1,1,TRUE
+"34323060","1 testable signature","out_of_scope",2,0,0,0,NA,FALSE
+"34367250","1 testable signature","included",9,9,9,1,1,TRUE
+"34408216","1 testable signature","included",4,15,4,1,0.266666666666667,FALSE
+"34409029","1 testable signature","out_of_scope",2,0,0,0,NA,FALSE
+"34488540","1 testable signature","included",3,3,3,1,1,TRUE
+"34558724","1 testable signature","included",11,11,11,1,1,TRUE
+"34664861","1 testable signature","included",5,5,5,1,1,TRUE
+"34737609","1 testable signature","included",5,5,5,1,1,TRUE
+"34777461","1 testable signature","included",9,9,9,1,1,TRUE
+"35095999","1 testable signature","included",11,1,1,0.0909090909090909,1,FALSE
+"32596372","1 testable signature","included",5,5,5,1,1,TRUE
+"33163400","1 testable signature","included",3,3,3,1,1,TRUE
+"28122330","1 testable signature","included",0,7,0,NA,0,FALSE
+"27797003","1 testable signature","unextractable",3,0,0,0,NA,FALSE
+"32741804","2 random sample","out_of_scope",0,0,0,NA,NA,FALSE
+"34652523","2 random sample","included",0,37,0,NA,0,FALSE
+"35117351","2 random sample","included",6,6,6,1,1,TRUE
+"38547420","2 random sample","included",0,6,0,NA,0,FALSE
+"38710798","2 random sample","included",4,7,4,1,0.571428571428571,FALSE
+"37934255","2 random sample","included",0,8,0,NA,0,FALSE
+"37352167","2 random sample","included",5,5,5,1,1,TRUE
+"37842058","2 random sample","included",8,8,8,1,1,TRUE
+"36221373","2 random sample","included",4,3,3,0.75,1,FALSE
+"36419832","2 random sample","included",4,4,4,1,1,TRUE
+"35433415","2 random sample","out_of_scope",0,0,0,NA,NA,FALSE
+"38148718","2 random sample","out_of_scope",0,0,0,NA,NA,FALSE
+"38681588","2 random sample","included",9,9,9,1,1,TRUE
+"39507021","2 random sample","included",7,7,7,1,1,TRUE
+"37575978","2 random sample","included",11,11,11,1,1,TRUE
+"37224123","2 random sample","included",3,25,3,1,0.12,FALSE
+"35936736","2 random sample","included",7,7,7,1,1,TRUE
+"37007546","2 random sample","included",3,16,3,1,0.1875,FALSE
+"37456238","2 random sample","included",6,6,6,1,1,TRUE
+"37932413","2 random sample","included",0,2,0,NA,0,FALSE
+"37986388","2 random sample","out_of_scope",0,0,0,NA,NA,FALSE
+"35715263","2 random sample","included",7,8,7,1,0.875,FALSE
+"36733364","2 random sample","included",0,6,0,NA,0,FALSE
+"35914372","2 random sample","included",0,6,0,NA,0,FALSE
+"35213857","2 random sample","included",11,11,11,1,1,TRUE
+"38351726","2 random sample","included",7,7,7,1,1,TRUE
+"23756188","2 random sample","out_of_scope",0,0,0,NA,NA,FALSE
+"37714937","2 random sample","out_of_scope",13,0,0,0,NA,FALSE
+"40163162","2 random sample","included",6,6,6,1,1,TRUE
+"39338406","2 random sample","included",4,4,4,1,1,TRUE
+"42035135","3 remaining signature","out_of_scope",8,0,0,0,NA,FALSE
+"42216531","3 remaining signature","included",6,13,6,1,0.461538461538462,FALSE
+"42298613","3 remaining signature","included",6,6,6,1,1,TRUE
+"39830029","3 remaining signature","included",6,6,6,1,1,TRUE
+"39834603","3 remaining signature","included",2,3,2,1,0.666666666666667,FALSE
+"39995658","3 remaining signature","included",9,9,9,1,1,TRUE
+"40178661","3 remaining signature","included",6,6,6,1,1,TRUE
+"40439814","3 remaining signature","included",10,10,10,1,1,TRUE
+"40530113","3 remaining signature","out_of_scope",4,0,0,0,NA,FALSE
+"40629658","3 remaining signature","included",6,6,6,1,1,TRUE
+"40686517","3 remaining signature","included",2,2,2,1,1,TRUE
+"40687243","3 remaining signature","included",8,8,8,1,1,TRUE
+"41158250","3 remaining signature","included",4,4,4,1,1,TRUE
+"41428187","3 remaining signature","included",4,4,4,1,1,TRUE
+"42164562","3 remaining signature","included",4,4,4,1,1,TRUE
+"37711103","3 remaining signature","included",6,6,6,1,1,TRUE
+"38240708","3 remaining signature","included",9,9,9,1,1,TRUE
+"38319706","3 remaining signature","included",11,11,11,1,1,TRUE
+"38481476","3 remaining signature","included",4,12,4,1,0.333333333333333,FALSE
+"38558328","3 remaining signature","included",15,15,15,1,1,TRUE
+"38586420","3 remaining signature","included",5,5,5,1,1,TRUE
+"38632255","3 remaining signature","included",4,4,4,1,1,TRUE
+"38647237","3 remaining signature","included",7,9,7,1,0.777777777777778,FALSE
+"38778157","3 remaining signature","included",3,19,3,1,0.157894736842105,FALSE
+"38850527","3 remaining signature","included",9,9,9,1,1,TRUE
+"38855504","3 remaining signature","included",9,9,9,1,1,TRUE
+"38952778","3 remaining signature","included",4,6,4,1,0.666666666666667,FALSE
+"39132150","3 remaining signature","included",7,7,7,1,1,TRUE
+"39143529","3 remaining signature","included",8,19,5,0.625,0.263157894736842,FALSE
+"39146558","3 remaining signature","included",4,7,4,1,0.571428571428571,FALSE
+"39522011","3 remaining signature","out_of_scope",10,0,0,0,NA,FALSE
+"39525036","3 remaining signature","included",7,7,7,1,1,TRUE
+"39604972","3 remaining signature","included",5,5,5,1,1,TRUE
+"40018402","3 remaining signature","included",4,5,4,1,0.8,FALSE
+"36221911","3 remaining signature","included",2,2,2,1,1,TRUE
+"36305249","3 remaining signature","out_of_scope",4,0,0,0,NA,FALSE
+"36609650","3 remaining signature","included",5,5,5,1,1,TRUE
+"36627319","3 remaining signature","included",7,33,7,1,0.212121212121212,FALSE
+"36774418","3 remaining signature","out_of_scope",8,0,0,0,NA,FALSE
+"36774446","3 remaining signature","included",7,7,7,1,1,TRUE
+"36874011","3 remaining signature","included",8,8,8,1,1,TRUE
+"36879187","3 remaining signature","included",12,13,12,1,0.923076923076923,FALSE
+"36881404","3 remaining signature","out_of_scope",4,0,0,0,NA,FALSE
+"36891153","3 remaining signature","included",5,5,5,1,1,TRUE
+"36915588","3 remaining signature","out_of_scope",3,0,0,0,NA,FALSE
+"36923797","3 remaining signature","included",12,13,12,1,0.923076923076923,FALSE
+"37006256","3 remaining signature","included",7,7,7,1,1,TRUE
+"37013777","3 remaining signature","out_of_scope",7,0,0,0,NA,FALSE
+"37034212","3 remaining signature","included",6,6,6,1,1,TRUE
+"37065578","3 remaining signature","included",8,8,8,1,1,TRUE
+"37076991","3 remaining signature","included",13,13,13,1,1,TRUE
+"37482612","3 remaining signature","included",6,6,6,1,1,TRUE
+"37547766","3 remaining signature","included",10,10,10,1,1,TRUE
+"37559652","3 remaining signature","included",4,4,4,1,1,TRUE
+"37643369","3 remaining signature","included",5,5,5,1,1,TRUE
+"37673886","3 remaining signature","out_of_scope",8,0,0,0,NA,FALSE
+"37744265","3 remaining signature","included",7,7,7,1,1,TRUE
+"37745054","3 remaining signature","included",6,6,6,1,1,TRUE
+"37818057","3 remaining signature","included",9,9,9,1,1,TRUE
+"37822882","3 remaining signature","included",8,8,8,1,1,TRUE
+"37980632","3 remaining signature","included",14,15,14,1,0.933333333333333,FALSE
+"38011277","3 remaining signature","included",7,7,7,1,1,TRUE
+"38021786","3 remaining signature","included",4,4,4,1,1,TRUE
+"38053861","3 remaining signature","included",9,8,8,0.888888888888889,1,FALSE
+"38058804","3 remaining signature","included",3,3,3,1,1,TRUE
+"38074028","3 remaining signature","out_of_scope",12,0,0,0,NA,FALSE
+"34877784","3 remaining signature","out_of_scope",5,0,0,0,NA,FALSE
+"35053601","3 remaining signature","out_of_scope",8,0,0,0,NA,FALSE
+"35178454","3 remaining signature","out_of_scope",4,0,0,0,NA,FALSE
+"35237359","3 remaining signature","included",7,7,7,1,1,TRUE
+"35311148","3 remaining signature","included",2,10,2,1,0.2,FALSE
+"35368654","3 remaining signature","included",5,5,5,1,1,TRUE
+"35368663","3 remaining signature","included",7,7,7,1,1,TRUE
+"35419410","3 remaining signature","out_of_scope",2,0,0,0,NA,FALSE
+"35464865","3 remaining signature","included",7,7,7,1,1,TRUE
+"35504892","3 remaining signature","out_of_scope",2,0,0,0,NA,FALSE
+"35592248","3 remaining signature","included",3,3,3,1,1,TRUE
+"35754819","3 remaining signature","included",7,6,6,0.857142857142857,1,FALSE
+"35768485","3 remaining signature","included",8,40,8,1,0.2,FALSE
+"35785155","3 remaining signature","included",13,13,13,1,1,TRUE
+"35896612","3 remaining signature","included",6,6,6,1,1,TRUE
+"35938013","3 remaining signature","included",4,4,4,1,1,TRUE
+"35941550","3 remaining signature","included",14,9,9,0.642857142857143,1,FALSE
+"36016939","3 remaining signature","included",7,10,7,1,0.7,FALSE
+"36059686","3 remaining signature","included",8,8,8,1,1,TRUE
+"36060239","3 remaining signature","included",14,14,14,1,1,TRUE
+"36078096","3 remaining signature","out_of_scope",5,0,0,0,NA,FALSE
+"36101742","3 remaining signature","out_of_scope",3,0,0,0,NA,FALSE
+"36110528","3 remaining signature","out_of_scope",8,0,0,0,NA,FALSE
+"36118184","3 remaining signature","out_of_scope",2,0,0,0,NA,FALSE
+"36171881","3 remaining signature","included",4,10,4,1,0.4,FALSE
+"36186456","3 remaining signature","included",5,6,5,1,0.833333333333333,FALSE
+"36281357","3 remaining signature","included",11,8,8,0.727272727272727,1,FALSE
+"36299578","3 remaining signature","included",12,12,12,1,1,TRUE
+"36300102","3 remaining signature","included",0,4,0,NA,0,FALSE
+"36330457","3 remaining signature","included",9,14,9,1,0.642857142857143,FALSE
+"36386454","3 remaining signature","included",7,7,7,1,1,TRUE
+"36386809","3 remaining signature","included",4,3,3,0.75,1,FALSE
+"36387469","3 remaining signature","out_of_scope",7,0,0,0,NA,FALSE
+"36428951","3 remaining signature","included",6,6,6,1,1,TRUE
+"36531243","3 remaining signature","included",4,4,4,1,1,TRUE
+"36626411","3 remaining signature","included",10,10,10,1,1,TRUE
+"36647499","3 remaining signature","included",10,10,10,1,1,TRUE
+"36686701","3 remaining signature","included",5,5,5,1,1,TRUE
+"33708243","3 remaining signature","included",2,2,2,1,1,TRUE
+"33739047","3 remaining signature","included",5,5,5,1,1,TRUE
+"33855028","3 remaining signature","included",7,5,5,0.714285714285714,1,FALSE
+"33869203","3 remaining signature","included",10,9,9,0.9,1,FALSE
+"33927753","3 remaining signature","out_of_scope",0,0,0,NA,NA,FALSE
+"33981850","3 remaining signature","included",3,3,3,1,1,TRUE
+"34249715","3 remaining signature","included",12,12,12,1,1,TRUE
+"34288805","3 remaining signature","included",2,9,2,1,0.222222222222222,FALSE
+"34306024","3 remaining signature","included",8,8,8,1,1,TRUE
+"34336859","3 remaining signature","included",6,6,6,1,1,TRUE
+"34338158","3 remaining signature","included",4,4,4,1,1,TRUE
+"34368141","3 remaining signature","included",3,8,0,0,0,FALSE
+"34408984","3 remaining signature","included",5,5,5,1,1,TRUE
+"34421308","3 remaining signature","included",11,15,6,0.545454545454545,0.4,FALSE
+"34486476","3 remaining signature","included",6,6,6,1,1,TRUE
+"34550610","3 remaining signature","included",7,7,7,1,1,TRUE
+"34820377","3 remaining signature","included",5,5,5,1,1,TRUE
+"34866936","3 remaining signature","included",14,8,8,0.571428571428571,1,FALSE
+"34872564","3 remaining signature","out_of_scope",7,0,0,0,NA,FALSE
+"34905504","3 remaining signature","included",2,5,2,1,0.4,FALSE
+"35111670","3 remaining signature","included",0,6,0,NA,0,FALSE
+"35116427","3 remaining signature","included",7,7,7,1,1,TRUE
+"31994347","3 remaining signature","included",5,6,5,1,0.833333333333333,FALSE
+"32190662","3 remaining signature","included",13,13,13,1,1,TRUE
+"32196072","3 remaining signature","out_of_scope",2,0,0,0,NA,FALSE
+"32218832","3 remaining signature","included",2,22,1,0.5,0.0454545454545455,FALSE
+"32426332","3 remaining signature","out_of_scope",5,0,0,0,NA,FALSE
+"32850350","3 remaining signature","included",2,2,2,1,1,TRUE
+"33584817","3 remaining signature","included",4,6,4,1,0.666666666666667,FALSE
+"30896819","3 remaining signature","included",9,5,5,0.555555555555556,1,FALSE
+"31777562","3 remaining signature","included",6,5,5,0.833333333333333,1,FALSE
+"35116848","3 remaining signature","included",7,4,4,0.571428571428571,1,FALSE
+"29588602","3 remaining signature","out_of_scope",4,0,0,0,NA,FALSE
+"30272355","3 remaining signature","included",14,9,9,0.642857142857143,1,FALSE
+"30288103","3 remaining signature","included",10,28,10,1,0.357142857142857,FALSE
+"30344725","3 remaining signature","out_of_scope",3,0,0,0,NA,FALSE
+"28881629","3 remaining signature","included",3,3,3,1,1,TRUE
+"27105492","3 remaining signature","included",3,9,3,1,0.333333333333333,FALSE
+"40082191","4 other retrieved paper","included",0,6,0,NA,0,FALSE
+"41540526","4 other retrieved paper","unextractable",0,0,0,NA,NA,FALSE
+"42186940","4 other retrieved paper","included",0,13,0,NA,0,FALSE
+"39630036","4 other retrieved paper","unextractable",0,0,0,NA,NA,FALSE
+"39780110","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"40490831","4 other retrieved paper","included",0,4,0,NA,0,FALSE
+"40542304","4 other retrieved paper","included",0,17,0,NA,0,FALSE
+"40936758","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"41094477","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"41439305","4 other retrieved paper","unextractable",0,0,0,NA,NA,FALSE
+"37154865","4 other retrieved paper","included",0,10,0,NA,0,FALSE
+"37999876","4 other retrieved paper","unextractable",0,0,0,NA,NA,FALSE
+"38043920","4 other retrieved paper","included",11,28,11,1,0.392857142857143,FALSE
+"38369264","4 other retrieved paper","included",0,11,0,NA,0,FALSE
+"38519942","4 other retrieved paper","included",0,0,0,NA,NA,FALSE
+"38601687","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"38761234","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"38859824","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"38877092","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"39470861","4 other retrieved paper","included",0,10,0,NA,0,FALSE
+"39554671","4 other retrieved paper","unextractable",0,0,0,NA,NA,FALSE
+"39669580","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"36621836","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"37058053","4 other retrieved paper","included",4,19,4,1,0.210526315789474,FALSE
+"37089382","4 other retrieved paper","included",0,15,0,NA,0,FALSE
+"37131252","4 other retrieved paper","unextractable",0,0,0,NA,NA,FALSE
+"37143472","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"37263079","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"37336075","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"37453971","4 other retrieved paper","included",0,24,0,NA,0,FALSE
+"37543671","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"37789154","4 other retrieved paper","included",0,19,0,NA,0,FALSE
+"37841237","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"37864709","4 other retrieved paper","unextractable",0,0,0,NA,NA,FALSE
+"38110999","4 other retrieved paper","included",0,8,0,NA,0,FALSE
+"34487018","4 other retrieved paper","included",0,2,0,NA,0,FALSE
+"35093068","4 other retrieved paper","included",0,19,0,NA,0,FALSE
+"35309906","4 other retrieved paper","included",16,16,16,1,1,TRUE
+"35675043","4 other retrieved paper","out_of_scope",13,0,0,0,NA,FALSE
+"35740511","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"35754800","4 other retrieved paper","included",0,16,0,NA,0,FALSE
+"35836852","4 other retrieved paper","included",0,14,0,NA,0,FALSE
+"35949000","4 other retrieved paper","included",0,15,0,NA,0,FALSE
+"35954243","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"35967425","4 other retrieved paper","out_of_scope",15,0,0,0,NA,FALSE
+"36050740","4 other retrieved paper","included",16,16,16,1,1,TRUE
+"36197217","4 other retrieved paper","included",0,9,0,NA,0,FALSE
+"36313456","4 other retrieved paper","included",8,16,8,1,0.5,FALSE
+"36386796","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"36389299","4 other retrieved paper","included",0,6,0,NA,0,FALSE
+"36398231","4 other retrieved paper","included",0,8,0,NA,0,FALSE
+"33309768","4 other retrieved paper","included",0,14,0,NA,0,FALSE
+"33996259","4 other retrieved paper","included",0,8,0,NA,0,FALSE
+"34012732","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"34386038","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"34438369","4 other retrieved paper","included",0,9,0,NA,0,FALSE
+"34777460","4 other retrieved paper","included",24,12,12,0.5,1,FALSE
+"34823534","4 other retrieved paper","included",0,8,0,NA,0,FALSE
+"34956321","4 other retrieved paper","included",0,13,0,NA,0,FALSE
+"35083132","4 other retrieved paper","unextractable",0,0,0,NA,NA,FALSE
+"35116321","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"32643848","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"32802839","4 other retrieved paper","included",0,3,0,NA,0,FALSE
+"30125988","4 other retrieved paper","included",0,2,0,NA,0,FALSE
+"30740686","4 other retrieved paper","unextractable",0,0,0,NA,NA,FALSE
+"31050375","4 other retrieved paper","included",0,4,0,NA,0,FALSE
+"31402485","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"32233597","4 other retrieved paper","included",0,6,0,NA,0,FALSE
+"29297704","4 other retrieved paper","unextractable",0,0,0,NA,NA,FALSE
+"29683112","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"30290038","4 other retrieved paper","included",0,4,0,NA,0,FALSE
+"30453959","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"30597925","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"27707839","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"28409273","4 other retrieved paper","included",0,8,0,NA,0,FALSE
+"28587642","4 other retrieved paper","included",0,2,0,NA,0,FALSE
+"26946307","4 other retrieved paper","out_of_scope",0,0,0,NA,NA,FALSE
+"37680151","5 database search (Scopus/WoS)","included",0,7,0,NA,0,FALSE
+"38590434","5 database search (Scopus/WoS)","included",0,4,0,NA,0,FALSE
+"doi:10.53388/lr20240006","5 database search (Scopus/WoS)","included",0,15,0,NA,0,FALSE
+"doi:10.3971/j.issn.1000-8578.2024.23.0677","5 database search (Scopus/WoS)","included",0,7,0,NA,0,FALSE
+"doi:10.1016/j.ejbt.2023.10.001","5 database search (Scopus/WoS)","included",0,7,0,NA,0,FALSE
+"doi:10.1166/jbn.2023.3528","5 database search (Scopus/WoS)","unextractable",0,0,0,NA,NA,FALSE
+"36212122","5 database search (Scopus/WoS)","included",0,14,0,NA,0,FALSE
+"35993946","5 database search (Scopus/WoS)","unextractable",0,0,0,NA,NA,FALSE
+"42055622","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"doi:10.53388/mdm20220520008","5 database search (Scopus/WoS)","included",0,13,0,NA,0,FALSE
+"doi:10.1016/j.prmcm.2022.100069","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"34394068","5 database search (Scopus/WoS)","included",0,11,0,NA,0,FALSE
+"33073959","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"paper_333","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"doi:10.1183/13993003.congress-2025.pa1805","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"paper_335","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"doi:10.1200/jco.2023.41.16_suppl.e20519","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"paper_337","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"42371822","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"doi:10.21294/1814-4861-2026-25-1-85-94","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"42088512","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"41894415","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"42177705","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"41665850","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"42128473","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"doi:10.5530/ctbp.2026.3.36","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"42400056","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"40809015","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"40291472","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"40554675","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"39440780","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"40903777","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"41373831","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"40980146","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"doi:10.1155/2024/8660434","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"39220365","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"38501112","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"39896807","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"38317661","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"38977039","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"38338752","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"doi:10.1016/j.bmc.2024.117922","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"38377935","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"37505170","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"37737469","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36018512","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36282144","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36445573","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36960858","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36911742","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"37545214","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36650118","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"37762205","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"37047493","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"37713833","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36685103","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"37881685","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36061963","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36551790","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36620541","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"35491725","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36388820","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"34651202","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36032107","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"36330438","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"34291356","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"33869018","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"33434533","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"34367239","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"34722321","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"34659218","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"34077998","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"33612038","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"33234576","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"33760334","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"34044218","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"33644044","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"33269379","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"34195204","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"32634463","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"32382346","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"32714991","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"31898160","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"31297509","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"32846981","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"32181394","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"31692042","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"32723695","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"32523949","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"30819158","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"30872662","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"30654440","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"31167784","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"31132294","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"doi:10.1145/3307339.3343249","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"31336999","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"31558162","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"29574704","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"29708351","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"29249332","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"30421807","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"29324442","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"29279851","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"doi:10.1109/bibm.2017.8217756","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"28846832","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"28652379","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"27980454","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"27072044","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"30190889","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE
+"25217850","5 database search (Scopus/WoS)","out_of_scope",0,0,0,NA,NA,FALSE

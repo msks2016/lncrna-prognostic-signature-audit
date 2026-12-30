@@ -1,0 +1,9 @@
+analysis,pct,kind
+"Published
+in-sample",98.5915492957747,signature
+"Published
+out-of-sample",94.3661971830986,signature
+"Random
+(equal weights)",13.9760563380282,random
+"Random
+(out-of-sample)",14.6887323943662,random

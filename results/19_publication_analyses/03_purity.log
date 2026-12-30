@@ -1,0 +1,9 @@
+purity available: 516 of 517 
+high-purity tumours (>=0.7): 169 
+                 analysis n_tumours pct_below_1tpm median_tpm
+                   <char>     <int>          <num>      <num>
+1:  Primary (all tumours)       516       58.66983  0.6315000
+2:    High purity (>=0.7)       169       61.23515  0.5539000
+3:        Purity-adjusted       516       54.20428  0.8279157
+4: Proliferation-adjusted       517       54.20428  0.8268353
+EXIT=0

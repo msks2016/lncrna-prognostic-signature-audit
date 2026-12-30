@@ -1,0 +1,505 @@
+case_id,vital,days_to_death,days_to_last_follow,stage,age_days,sex
+TCGA-56-8305,Alive,,105.0,Stage IB,26428,male
+TCGA-33-4538,Dead,2979,2979.0,Stage IIIA,24174,male
+TCGA-18-3409,Alive,,,,29445,male
+TCGA-56-8308,Alive,,517.0,Stage IIB,29139,male
+TCGA-60-2696,Dead,109,,,,female
+TCGA-51-6867,Dead,1856,,Stage I,26523,female
+TCGA-21-1077,Dead,1058,,,24167,male
+TCGA-96-A4JK,Alive,,,,,male
+TCGA-60-2712,Dead,274,,,,female
+TCGA-56-7221,Alive,,608.0,Stage IB,28873,male
+TCGA-21-A5DI,Alive,,979.0,Stage IA,28374,male
+TCGA-77-8138,Dead,539,,,27514,male
+TCGA-43-7657,Alive,,236.0,Stage IA,25042,female
+TCGA-60-2695,Alive,,642.0,Stage IB,27211,female
+TCGA-21-1070,Alive,,3636.0,Stage IIIA,22273,female
+TCGA-94-7033,Alive,,640.0,Stage IB,26948,male
+TCGA-60-2710,Alive,,2024.0,Stage IIA,24669,female
+TCGA-33-4589,Dead,47,47.0,Stage IIB,22754,female
+TCGA-68-8250,Alive,,,,,male
+TCGA-34-2604,Dead,958,,Stage IB,29827,female
+TCGA-60-2715,Dead,1075,,Stage IA,18990,male
+TCGA-NK-A5D1,Alive,,,,,male
+TCGA-43-2576,Alive,,1223.0,Stage IIIA,22805,female
+TCGA-22-5472,Dead,1975,,,25384,male
+TCGA-22-1017,Dead,1485,1485.0,Stage IA,22880,male
+TCGA-60-2698,Dead,311,,Stage IIB,22800,male
+TCGA-18-3410,Dead,146,146.0,Stage IIB,29827,male
+TCGA-18-3406,Dead,371,,,24834,male
+TCGA-22-1011,Dead,53,,Stage IB,26732,male
+TCGA-O2-A52W,Dead,261,,Stage I,23156,male
+TCGA-56-A49D,Alive,,637.0,Stage IIIA,24745,male
+TCGA-56-8504,Alive,,510.0,Stage IB,27210,male
+TCGA-37-A5EM,Alive,,867.0,Stage II,18011,male
+TCGA-66-2763,Alive,,30.0,Stage IB,23315,female
+TCGA-66-2744,Alive,,30.0,Stage IIB,26084,male
+TCGA-22-1000,Dead,454,,Stage IB,27901,male
+TCGA-37-4135,Alive,,207.0,Stage IB,25041,male
+TCGA-60-2697,Dead,372,,Stage IIA,14984,male
+TCGA-56-8628,Alive,,616.0,Stage IA,28805,male
+TCGA-21-1076,Alive,,,,21438,female
+TCGA-18-5595,Dead,827,,Stage IB,18611,male
+TCGA-43-A474,Alive,,353.0,Stage IIA,24286,male
+TCGA-56-8625,Dead,315,315.0,Stage IIIA,24188,female
+TCGA-18-3416,Dead,973,,,31375,male
+TCGA-43-7658,Dead,2378,,,30039,female
+TCGA-60-2708,Alive,,2447.0,Stage IIB,23691,female
+TCGA-90-7766,Alive,,289.0,Stage IA,24354,female
+TCGA-85-6175,Dead,294,,Stage IIB,23228,female
+TCGA-94-A4VJ,Alive,,430.0,Stage IA,25991,female
+TCGA-22-4607,Dead,587,,Stage IB,27601,male
+TCGA-39-5039,Dead,544,,,,male
+TCGA-33-4532,Dead,3924,,,24009,male
+TCGA-77-7463,Dead,1423,,Stage IB,27520,male
+TCGA-22-5485,Dead,916,,Stage IA,21488,female
+TCGA-63-7023,Alive,,1682.0,Stage IIA,,male
+TCGA-77-8153,Alive,,1992.0,Stage IB,28253,female
+TCGA-34-2605,Dead,881,,,28227,male
+TCGA-34-2609,Dead,951,,,30461,male
+TCGA-34-5234,Alive,,2271.0,Stage IA,26072,female
+TCGA-21-1081,Dead,284,,Stage IIB,25440,male
+TCGA-85-8666,Dead,687,687.0,Stage IB,23906,male
+TCGA-98-8020,Dead,84,,,20520,female
+TCGA-96-8170,Alive,,531.0,Stage IIA,27558,female
+TCGA-58-A46K,Dead,1045,,,22602,male
+TCGA-56-7222,Dead,562,,,22524,male
+TCGA-33-4586,Dead,428,,,21317,male
+TCGA-56-6546,Dead,,,Stage IIA,24594,male
+TCGA-63-A5MP,Alive,,,,21329,male
+TCGA-22-4601,Dead,1057,,,27462,female
+TCGA-22-5480,Dead,2170,,,26024,female
+TCGA-98-A53C,Alive,,822.0,Stage IA,28146,female
+TCGA-66-2737,Alive,,61.0,Stage IIB,26390,male
+TCGA-39-5036,Alive,,2165.0,Stage IB,26963,male
+TCGA-94-A5I4,Alive,,491.0,Stage IIA,22299,male
+TCGA-85-A513,Alive,,910.0,Stage IA,21967,female
+TCGA-85-A511,Dead,455,455.0,Stage IIB,22759,male
+TCGA-43-8115,Alive,,407.0,Stage IIA,26406,female
+TCGA-68-A59J,Alive,,448.0,Stage IB,27031,female
+TCGA-NC-A5HO,Alive,,1336.0,Stage IIIA,25694,female
+TCGA-39-5019,Alive,,3387.0,Stage IB,25756,male
+TCGA-33-4547,Alive,,2419.0,Stage IB,25056,male
+TCGA-46-6025,Alive,,324.0,Stage IIB,26168,male
+TCGA-58-8392,Dead,501,,Stage IB,25710,male
+TCGA-66-2759,Alive,,762.0,Stage IIIA,24287,male
+TCGA-66-2780,Dead,366,,Stage IB,23955,male
+TCGA-77-8150,Dead,1655,,,24752,male
+TCGA-60-2709,Alive,,1505.0,Stage IB,25453,male
+TCGA-22-5492,Dead,506,,Stage IIIA,26838,female
+TCGA-85-8287,Dead,23,23.0,Stage IA,26401,male
+TCGA-56-7579,Dead,951,,,22781,male
+TCGA-22-4593,Dead,1067,,Stage IIA,28385,male
+TCGA-33-AASD,Dead,2249,,Stage IA,30623,male
+TCGA-39-5021,Dead,2086,,,27770,male
+TCGA-22-5491,Dead,1713,,Stage IA,27145,male
+TCGA-60-2707,Dead,667,,,26337,male
+TCGA-77-7141,Alive,,15.0,Stage IB,23584,male
+TCGA-63-7022,Alive,,2073.0,Stage IA,,female
+TCGA-98-A53H,Alive,,618.0,Stage IA,27928,female
+TCGA-60-2719,Alive,,1297.0,Stage IB,30379,female
+TCGA-18-3421,Alive,,2645.0,Stage IB,23972,male
+TCGA-85-8072,Alive,,932.0,Stage IA,22069,male
+TCGA-NC-A5HF,Dead,138,,Stage IIIB,27038,male
+TCGA-37-4141,Alive,,12.0,Stage IA,24048,female
+TCGA-39-5027,Alive,,3108.0,Stage IB,26714,male
+TCGA-77-8146,Alive,,3189.0,Stage IA,26533,male
+TCGA-66-2754,Alive,,61.0,Stage IIIA,24471,male
+TCGA-94-A5I6,Alive,,538.0,Stage IIB,22949,male
+TCGA-LA-A446,Alive,,401.0,Stage IA,25199,male
+TCGA-85-A53L,Alive,,377.0,Stage IIA,23065,male
+TCGA-85-8070,Alive,,960.0,Stage IB,26183,male
+TCGA-22-1012,Dead,429,,Stage IB,29273,female
+TCGA-46-3767,Alive,,396.0,Stage IA,27912,male
+TCGA-46-3768,Dead,299,,Stage IIIA,21307,male
+TCGA-85-A50M,Dead,826,826.0,Stage IIA,17429,male
+TCGA-56-A5DR,Alive,,4.0,Stage IA,29828,male
+TCGA-77-A5G8,Alive,,1884.0,Stage IIB,25921,male
+TCGA-94-8490,Alive,,153.0,Stage IIB,25588,male
+TCGA-90-7769,Alive,,358.0,Stage IIB,20276,male
+TCGA-34-8455,Dead,123,,,,male
+TCGA-56-A62T,Alive,,440.0,Stage IIA,28522,male
+TCGA-77-A5FZ,Dead,3838,,Stage IIIB,23436,male
+TCGA-56-7823,Alive,,1011.0,Stage IIA,21344,female
+TCGA-34-2596,Dead,80,,Stage IIB,25574,male
+TCGA-22-4595,Dead,734,,,21730,male
+TCGA-43-5670,Alive,,849.0,Stage IIA,25652,male
+TCGA-66-2786,Alive,,790.0,Stage IA,25051,female
+TCGA-33-A4WN,Dead,143,143.0,Stage IB,22268,male
+TCGA-O2-A52V,Dead,1335,,Stage II,27449,female
+TCGA-77-8145,Dead,212,,,,male
+TCGA-77-A5GB,Dead,0,,,32872,male
+TCGA-85-8479,Alive,,468.0,Stage IA,24350,male
+TCGA-58-8390,Alive,,911.0,Stage IIA,25827,male
+TCGA-52-7812,Dead,835,,,25678,male
+TCGA-85-A4QQ,Dead,927,927.0,Stage IB,25065,male
+TCGA-39-5030,Dead,59,,Stage IIIA,29893,female
+TCGA-O2-A5IB,Dead,340,,,26464,female
+TCGA-77-8144,Alive,,833.0,Stage IB,25796,male
+TCGA-NK-A7XE,Alive,,13.0,Stage IIIB,24319,male
+TCGA-85-A50Z,Alive,,493.0,Stage IIA,20941,male
+TCGA-37-4129,Alive,,242.0,Stage IA,19154,female
+TCGA-56-7730,Dead,198,198.0,Stage IIA,26699,male
+TCGA-63-A5MV,Alive,,1100.0,Stage IIA,,male
+TCGA-66-2794,Alive,,1645.0,Stage IIIB,23710,male
+TCGA-33-A5GW,Dead,9,9.0,Stage IIA,24586,male
+TCGA-85-8048,Alive,,765.0,Stage IA,22907,male
+TCGA-60-2722,Alive,,,,25118,male
+TCGA-56-A4BW,Alive,,585.0,Stage IIA,20301,male
+TCGA-22-4613,Dead,358,,Stage IA,26722,female
+TCGA-77-A5G7,Dead,180,,Stage IA,23090,male
+TCGA-63-A5MN,Dead,345,345.0,Stage IIB,,female
+TCGA-37-3792,Alive,,12.0,Stage IB,25502,male
+TCGA-85-7698,Alive,,952.0,Stage IA,17651,male
+TCGA-58-8387,Dead,403,,Stage IIA,21952,male
+TCGA-18-3415,Dead,2803,2803.0,Stage IB,28430,male
+TCGA-66-2793,Dead,306,,Stage IIIB,25111,male
+TCGA-43-8116,Alive,,358.0,Stage IA,26790,male
+TCGA-21-1079,Dead,965,,Stage IIIA,26176,male
+TCGA-33-AASJ,Dead,3600,,Stage IB,22179,male
+TCGA-21-5786,Alive,,1032.0,Stage IB,23649,male
+TCGA-77-8009,Dead,1695,1695.0,Stage IIB,25037,male
+TCGA-77-8128,Dead,1150,1150.0,Stage IIIA,21986,male
+TCGA-63-A5MY,Alive,,1052.0,Stage IA,,male
+TCGA-85-7710,Alive,,42.0,Stage IA,21790,female
+TCGA-66-2770,Alive,,700.0,Stage IB,28945,male
+TCGA-77-A5GH,Alive,,1182.0,Stage IB,29843,male
+TCGA-60-2726,Dead,358,,Stage IIA,20618,male
+TCGA-66-2742,Alive,,641.0,Stage IV,25688,male
+TCGA-37-A5EN,Alive,,660.0,Stage IIIB,21600,male
+TCGA-56-8626,Dead,302,302.0,Stage IA,21908,male
+TCGA-58-8388,Dead,412,412.0,Stage IB,21949,male
+TCGA-37-A5EL,Dead,1143,1143.0,Stage IIB,19371,male
+TCGA-85-8350,Alive,,683.0,Stage IA,22526,male
+TCGA-63-A5MB,Alive,,3123.0,Stage IB,,male
+TCGA-33-4566,Dead,5287,5287.0,Stage IB,14643,male
+TCGA-56-8503,Alive,,41.0,Stage IIB,28095,female
+TCGA-68-8251,Alive,,406.0,Stage IB,28739,male
+TCGA-98-7454,Alive,,652.0,Stage IB,26827,male
+TCGA-66-2771,Alive,,578.0,Stage IIB,22219,male
+TCGA-85-8276,Alive,,1050.0,Stage IIA,22707,male
+TCGA-66-2765,Alive,,61.0,Stage IB,23465,male
+TCGA-34-5927,Alive,,,,26102,female
+TCGA-43-6771,Dead,166,,Stage IB,31052,male
+TCGA-63-7020,Alive,,2133.0,Stage IA,,male
+TCGA-77-7335,Dead,2133,,Stage IIIB,22863,female
+TCGA-66-2734,Alive,,1311.0,Stage IB,22919,female
+TCGA-21-1080,Alive,,3724.0,Stage IB,24253,male
+TCGA-18-3411,Alive,,3576.0,Stage IIIA,23370,female
+TCGA-43-A56V,Alive,,,,22830,male
+TCGA-85-A512,Alive,,465.0,Stage IIA,16811,male
+TCGA-39-5011,Alive,,4053.0,Stage IA,25788,female
+TCGA-43-2581,Alive,,1176.0,Stage IIIA,17447,female
+TCGA-66-2800,Alive,,1492.0,Stage IIIB,25810,male
+TCGA-34-5240,Alive,,1541.0,Stage IIB,26735,female
+TCGA-63-6202,Alive,,1602.0,Stage IIA,,male
+TCGA-56-7731,Dead,3,3.0,Stage IB,24441,female
+TCGA-77-6844,Dead,2284,,,29008,male
+TCGA-77-8007,Dead,198,,Stage IIB,25102,male
+TCGA-98-A539,Alive,,173.0,Stage IIB,23098,male
+TCGA-18-3412,Dead,345,,,19298,male
+TCGA-NC-A5HM,Alive,,1212.0,Stage IB,27938,male
+TCGA-85-7697,Alive,,1063.0,Stage IIB,17921,male
+TCGA-22-1005,Dead,1953,,Stage IA,23322,male
+TCGA-77-7337,Dead,3253,,Stage IIB,24065,male
+TCGA-63-5131,Dead,,,Stage IIB,,male
+TCGA-85-A5B5,Alive,,111.0,Stage IA,21450,male
+TCGA-51-4080,Dead,12,,Stage IIIB,24054,male
+TCGA-66-2753,Alive,,31.0,Stage IB,25506,male
+TCGA-22-0944,Dead,223,,Stage IB,22329,male
+TCGA-66-2783,Alive,,759.0,Stage IIIB,24686,male
+TCGA-34-5239,Alive,,,,29058,male
+TCGA-98-A53A,Dead,552,552.0,Stage IB,25662,male
+TCGA-46-3769,Alive,,135.0,,20941,male
+TCGA-34-2600,Dead,1874,,Stage IA,28072,female
+TCGA-66-2795,Alive,,122.0,Stage IIIB,24897,male
+TCGA-92-8064,Alive,,160.0,,21417,male
+TCGA-66-2758,Alive,,639.0,Stage IB,26209,male
+TCGA-98-A538,Alive,,826.0,Stage IIB,24698,male
+TCGA-90-7767,Alive,,89.0,Stage IIB,20534,male
+TCGA-XC-AA0X,Dead,6,,Stage IA,28211,female
+TCGA-77-7138,Dead,340,,Stage IB,24594,male
+TCGA-NC-A5HK,Alive,,128.0,Stage IIB,21531,female
+TCGA-22-1002,Dead,131,,Stage IA,25359,male
+TCGA-21-5782,Dead,962,,Stage IB,24969,female
+TCGA-18-3417,Dead,1097,1097.0,Stage IV,24019,male
+TCGA-39-5037,Alive,,1690.0,Stage IIA,23868,male
+TCGA-63-A5MS,Alive,,2381.0,Stage IB,,male
+TCGA-60-2725,Alive,,816.0,Stage IB,27073,male
+TCGA-92-8065,Alive,,70.0,Stage IIB,27049,female
+TCGA-77-A5G6,Dead,678,,Stage IIIA,24215,male
+TCGA-85-8277,Dead,307,307.0,Stage IIIA,25793,male
+TCGA-22-4591,Dead,623,,,29693,male
+TCGA-34-5232,Alive,,2471.0,Stage IIA,27633,female
+TCGA-56-8622,Alive,,55.0,Stage IB,24861,male
+TCGA-46-6026,Alive,,423.0,Stage IIB,29890,male
+TCGA-22-A5C4,Alive,,671.0,Stage IIA,25629,male
+TCGA-34-2608,Dead,1000,,Stage IB,30958,male
+TCGA-46-3766,Alive,,370.0,Stage IA,22707,female
+TCGA-98-A53B,Dead,61,,Stage IB,25390,male
+TCGA-85-7950,Alive,,576.0,Stage IB,16975,male
+TCGA-98-8023,Alive,,649.0,Stage IIIA,25732,male
+TCGA-56-A4ZK,Alive,,570.0,Stage IB,28039,female
+TCGA-22-5473,Dead,1933,,,28826,male
+TCGA-33-AASB,Dead,211,,Stage IB,24183,male
+TCGA-66-2773,Dead,92,,Stage IB,25355,male
+TCGA-NK-A5CT,Alive,,,,25259,male
+TCGA-85-8664,Dead,550,550.0,Stage IIB,26954,male
+TCGA-NC-A5HJ,Dead,418,,Stage IIB,21730,male
+TCGA-85-7843,Alive,,35.0,Stage IIA,18353,male
+TCGA-85-8049,Alive,,579.0,Stage IB,20995,male
+TCGA-LA-A7SW,Dead,408,,,26353,male
+TCGA-34-8454,Alive,,1180.0,Stage IIIA,22913,female
+TCGA-NC-A5HD,Dead,2,,Stage IIB,28916,male
+TCGA-85-7699,Dead,1001,,,27725,male
+TCGA-22-5479,Dead,2625,2625.0,Stage IB,23563,male
+TCGA-37-3789,Alive,,13.0,Stage IB,23782,male
+TCGA-56-A4BX,Alive,,405.0,Stage IIA,25745,male
+TCGA-21-1075,Alive,,2134.0,Stage IIB,21093,male
+TCGA-O2-A52N,Dead,1006,,Stage I,28520,male
+TCGA-21-1082,Alive,,3644.0,Stage IB,22492,male
+TCGA-52-7811,Dead,266,266.0,Stage IB,24782,male
+TCGA-68-A59I,Alive,,,,26998,female
+TCGA-98-8021,Alive,,937.0,Stage IA,27738,female
+TCGA-85-7844,Alive,,911.0,Stage IB,26141,male
+TCGA-18-3407,Dead,136,,Stage IIIA,,male
+TCGA-21-1083,Dead,1315,,Stage IA,27708,male
+TCGA-58-A46L,Alive,,1723.0,Stage IIIA,26685,male
+TCGA-33-6737,Dead,601,,,,male
+TCGA-22-5471,Alive,,1845.0,Stage IB,27749,male
+TCGA-43-5668,Dead,559,,,,male
+TCGA-56-8623,Dead,692,,,26876,male
+TCGA-94-7557,Dead,5,,Stage IB,26802,male
+TCGA-56-8629,Alive,,481.0,Stage IIA,23346,male
+TCGA-94-7943,Alive,,559.0,Stage IA,29282,male
+TCGA-98-A53D,Dead,645,,,25304,male
+TCGA-90-6837,Alive,,758.0,Stage IIB,23511,male
+TCGA-21-1078,Dead,474,,,28382,male
+TCGA-33-4533,Alive,,4068.0,Stage IB,28001,female
+TCGA-92-7341,Alive,,106.0,Stage IB,26134,male
+TCGA-85-A4JB,Alive,,942.0,Stage IIB,27315,male
+TCGA-NK-A5CR,Alive,,2542.0,Stage IB,28126,male
+TCGA-J1-A4AH,Alive,,581.0,Stage IIA,25893,male
+TCGA-18-4083,Dead,188,188.0,Stage IIB,23125,male
+TCGA-56-8624,Alive,,420.0,Stage IIB,30798,male
+TCGA-43-2578,Dead,684,,,,female
+TCGA-56-8201,Dead,397,,,,male
+TCGA-90-7964,Alive,,,,,male
+TCGA-39-5029,Dead,740,,,25204,male
+TCGA-77-A5GA,Alive,,,,22708,male
+TCGA-96-7545,Dead,1736,,,,male
+TCGA-34-5236,Dead,276,276.0,Stage IIB,21935,male
+TCGA-60-2711,Alive,,1260.0,Stage IB,23651,female
+TCGA-60-2721,Alive,,,,,male
+TCGA-60-2720,Alive,,97.0,Stage IB,22238,female
+TCGA-94-8035,Alive,,122.0,Stage IIB,23399,male
+TCGA-63-A5MW,Alive,,1639.0,Stage IB,,male
+TCGA-60-2714,Alive,,1531.0,Stage IIB,24169,female
+TCGA-77-7140,Dead,632,,,,female
+TCGA-68-7755,Alive,,83.0,Stage IIA,21936,female
+TCGA-56-1622,Dead,881,,Stage IB,21371,male
+TCGA-34-5928,Alive,,1196.0,Stage IIB,30334,female
+TCGA-O2-A52S,Dead,387,,Stage III,21182,female
+TCGA-77-7142,Alive,,2227.0,Stage IB,21796,female
+TCGA-56-7223,Dead,442,,,24420,male
+TCGA-85-8052,Alive,,734.0,Stage IIB,19671,male
+TCGA-22-5489,Dead,1912,,,24348,male
+TCGA-52-7622,Alive,,862.0,Stage IA,22807,female
+TCGA-56-8082,Alive,,455.0,Stage IIA,29440,female
+TCGA-22-0940,Dead,669,,Stage IIA,26272,male
+TCGA-66-2792,Alive,,913.0,Stage IIB,21428,male
+TCGA-43-6647,Alive,,757.0,Stage IIB,25378,female
+TCGA-22-5481,Dead,2409,,Stage IIB,26419,female
+TCGA-92-8063,Alive,,122.0,Stage IIIA,19193,male
+TCGA-43-6770,Alive,,653.0,Stage IB,21683,female
+TCGA-77-8008,Dead,2639,,Stage IB,24948,male
+TCGA-43-A475,Alive,,296.0,Stage IIB,24680,female
+TCGA-77-8140,Dead,351,351.0,Stage IIB,24415,female
+TCGA-60-2704,Dead,1154,,Stage IIB,26927,male
+TCGA-33-4587,Dead,1656,,Stage IB,23062,female
+TCGA-22-5478,Dead,24,,Stage IB,28978,male
+TCGA-22-4609,Dead,291,,Stage IA,29844,male
+TCGA-77-8139,Alive,,3166.0,Stage IIB,26464,male
+TCGA-NC-A5HP,Dead,770,,,25709,male
+TCGA-21-5784,Alive,,1268.0,Stage IB,29362,female
+TCGA-NC-A5HQ,Dead,448,,Stage IIIA,25781,male
+TCGA-18-4086,Dead,85,,Stage IB,23731,male
+TCGA-85-A4JC,Dead,604,604.0,Stage IIA,30942,male
+TCGA-22-4605,Dead,974,,Stage IB,28623,female
+TCGA-56-8309,Alive,,428.0,Stage IA,24382,male
+TCGA-66-2756,Alive,,30.0,Stage IIIB,24929,male
+TCGA-63-A5MH,Alive,,,,,male
+TCGA-85-8584,Dead,383,383.0,Stage IIA,26081,male
+TCGA-77-8154,Alive,,1841.0,Stage IA,24640,male
+TCGA-85-8481,Dead,236,236.0,Stage IIB,25782,male
+TCGA-85-7696,Alive,,1111.0,Stage IA,23413,male
+TCGA-66-2727,Dead,516,,Stage IB,20150,female
+TCGA-NK-A5CX,Alive,,111.0,Stage IIA,26879,male
+TCGA-L3-A524,Dead,490,490.0,Stage IIB,16765,female
+TCGA-34-5929,Dead,151,151.0,Stage IB,28844,female
+TCGA-85-8580,Alive,,1113.0,Stage IB,19301,female
+TCGA-90-A4ED,Alive,,615.0,Stage IB,25453,male
+TCGA-56-A5DS,Alive,,8.0,Stage IB,26355,female
+TCGA-98-A53J,Alive,,630.0,Stage IB,28485,male
+TCGA-21-1072,Alive,,3016.0,Stage IB,27397,male
+TCGA-63-A5MI,Alive,,1784.0,Stage IIIA,,male
+TCGA-77-8148,Alive,,2023.0,Stage IIIA,24918,male
+TCGA-77-6842,Dead,899,,,29062,male
+TCGA-85-A4CN,Alive,,1038.0,Stage IIB,20490,female
+TCGA-22-5474,Dead,445,,Stage IB,27271,male
+TCGA-66-2791,Dead,153,,Stage IIIB,24138,male
+TCGA-85-A4PA,Alive,,741.0,Stage IB,22614,male
+TCGA-18-4721,Alive,,4694.0,Stage IA,27076,male
+TCGA-77-8131,Dead,383,,Stage IB,26611,male
+TCGA-63-A5MJ,Alive,,1824.0,Stage IIB,,male
+TCGA-37-5819,Alive,,103.0,Stage IIIA,23726,male
+TCGA-34-7107,Dead,34,,Stage II,25677,male
+TCGA-22-4594,Dead,1470,,Stage IIIA,22115,female
+TCGA-NC-A5HI,Alive,,,,25051,female
+TCGA-63-A5MU,Dead,,420.0,Stage IIB,,male
+TCGA-43-8118,Dead,89,,Stage IIA,20258,female
+TCGA-NC-A5HL,Dead,88,,Stage IIA,26977,male
+TCGA-6A-AB49,Dead,,,Stage IB,,female
+TCGA-96-7544,Dead,2160,2160.0,Stage IIB,30548,male
+TCGA-37-4130,Alive,,247.0,Stage IA,20652,male
+TCGA-34-8456,Alive,,804.0,Stage IIA,26183,female
+TCGA-MF-A522,Dead,360,360.0,Stage IB,20051,male
+TCGA-85-8355,Alive,,61.0,Stage IA,23227,male
+TCGA-60-2716,Alive,,1475.0,Stage IIB,14345,male
+TCGA-63-A5MM,Dead,456,,,25566,female
+TCGA-77-8130,Alive,,4765.0,Stage IIB,25260,male
+TCGA-79-5596,Alive,,,Stage IIIA,,male
+TCGA-90-A59Q,Dead,322,322.0,Stage IIA,22420,female
+TCGA-43-3394,Dead,1190,,,19862,male
+TCGA-56-8304,Alive,,106.0,Stage IA,26803,female
+TCGA-18-3419,Alive,,2811.0,Stage IIB,26813,male
+TCGA-92-7340,Alive,,82.0,Stage IIA,16447,female
+TCGA-51-4079,Dead,12,,Stage IB,26899,female
+TCGA-85-6560,Alive,,1259.0,Stage IIA,21768,male
+TCGA-18-5592,Alive,,1519.0,Stage IIB,21020,male
+TCGA-NC-A5HT,Alive,,,,25669,male
+TCGA-85-8288,Dead,402,402.0,Stage IIA,25629,male
+TCGA-66-2789,Dead,123,,Stage IIIB,26753,male
+TCGA-39-5016,Alive,,3850.0,Stage IIA,16306,male
+TCGA-66-2782,Dead,365,365.0,Stage IIB,26237,male
+TCGA-43-3920,Alive,,1007.0,Stage IB,26059,male
+TCGA-52-7809,Dead,166,166.0,Stage IB,27233,male
+TCGA-O2-A52Q,Dead,113,,Stage III,16429,female
+TCGA-68-7757,Alive,,211.0,Stage IA,27272,male
+TCGA-77-8156,Alive,,1106.0,Stage IB,22198,male
+TCGA-52-7810,Alive,,923.0,Stage IIB,22241,female
+TCGA-66-2777,Alive,,61.0,Stage IB,26085,male
+TCGA-85-A4CL,Dead,921,921.0,Stage IA,24005,male
+TCGA-66-2769,Dead,215,,Stage IIIB,27515,male
+TCGA-21-5783,Dead,2680,,Stage IB,27904,male
+TCGA-56-8307,Alive,,818.0,Stage IIB,20411,female
+TCGA-43-7656,Alive,,596.0,Stage IA,25991,male
+TCGA-56-7580,Alive,,925.0,Stage IB,30740,male
+TCGA-39-5031,Dead,1841,1841.0,Stage IA,28106,female
+TCGA-66-2766,Alive,,31.0,Stage IIIA,19814,male
+TCGA-66-2757,Dead,1338,,,24926,female
+TCGA-22-4596,Dead,17,,Stage IB,25448,female
+TCGA-63-A5MR,Alive,,2716.0,Stage IB,,female
+TCGA-66-2790,Alive,,699.0,Stage IIB,26420,male
+TCGA-43-6773,Dead,116,,Stage IIB,28036,male
+TCGA-77-7465,Alive,,990.0,Stage IIA,21548,male
+TCGA-33-AAS8,Dead,1114,,Stage IA,21675,female
+TCGA-43-6143,Alive,,699.0,Stage IB,25820,male
+TCGA-66-2768,Alive,,61.0,Stage IIB,20970,male
+TCGA-90-A4EE,Alive,,688.0,Stage IIA,19676,male
+TCGA-85-A4QR,Alive,,600.0,Stage IB,24756,male
+TCGA-66-2778,Alive,,578.0,Stage IIIB,25080,female
+TCGA-NC-A5HG,Alive,,1963.0,Stage IIIA,21608,male
+TCGA-56-A4ZJ,Alive,,,,,female
+TCGA-98-8022,Dead,933,933.0,Stage IA,22487,male
+TCGA-94-8491,Alive,,810.0,Stage IIA,26698,male
+TCGA-22-5477,Dead,1346,,Stage IA,24055,male
+TCGA-56-6545,Alive,,666.0,Stage IB,28400,female
+TCGA-NC-A5HR,Alive,,,Stage I,25039,female
+TCGA-18-3414,Dead,716,716.0,Stage IV,26938,male
+TCGA-39-5035,Alive,,2080.0,Stage IA,26383,female
+TCGA-22-5483,Dead,573,,,27677,male
+TCGA-34-A5IX,Alive,,1031.0,Stage IIB,29391,male
+TCGA-56-5897,Alive,,378.0,Stage IA,27118,male
+TCGA-85-8582,Alive,,1160.0,Stage IA,18168,male
+TCGA-77-8143,Dead,803,803.0,Stage IIIA,27772,male
+TCGA-33-AASI,Dead,1344,,Stage IIB,23965,female
+TCGA-21-1071,Dead,1426,,,25508,male
+TCGA-39-5034,Dead,1107,,,27034,female
+TCGA-77-8133,Dead,1640,,Stage IIA,27139,male
+TCGA-85-A510,Alive,,482.0,Stage IIB,27067,female
+TCGA-56-A4BY,Dead,543,543.0,Stage IB,24445,male
+TCGA-60-2706,Alive,,2820.0,Stage IA,21477,male
+TCGA-77-6843,Dead,2224,,Stage IIA,27291,male
+TCGA-60-2703,Dead,2945,,,28760,male
+TCGA-37-3783,Alive,,122.0,Stage IIIA,18728,male
+TCGA-85-8071,Alive,,815.0,Stage IIA,19158,male
+TCGA-68-7756,Alive,,202.0,Stage IIIA,30763,male
+TCGA-39-5022,Dead,1679,,,29304,male
+TCGA-85-6561,Alive,,1224.0,Stage IB,24234,male
+TCGA-85-8351,Alive,,510.0,Stage IIA,26437,male
+TCGA-43-A56U,Alive,,432.0,Stage IA,27847,female
+TCGA-34-5231,Dead,1984,1984.0,Stage IA,26525,male
+TCGA-33-6738,Alive,,1927.0,Stage IIIA,29368,male
+TCGA-56-7582,Alive,,601.0,Stage IB,30678,male
+TCGA-66-2785,Alive,,60.0,Stage IB,23772,male
+TCGA-21-5787,Dead,329,,,24174,male
+TCGA-37-4132,Alive,,227.0,Stage IV,22520,female
+TCGA-66-2781,Alive,,121.0,Stage IB,24471,male
+TCGA-85-8353,Dead,94,94.0,Stage IIIA,26549,male
+TCGA-96-8169,Alive,,557.0,Stage IA,24674,female
+TCGA-NC-A5HE,Alive,,,Stage III,,male
+TCGA-63-A5MT,Alive,,498.0,Stage IIB,,male
+TCGA-L3-A4E7,Alive,,392.0,Stage IB,26232,male
+TCGA-39-5028,Dead,52,,Stage IIIA,27707,male
+TCGA-60-2724,Alive,,717.0,Stage IIIA,17462,male
+TCGA-56-5898,Alive,,555.0,Stage IA,25441,male
+TCGA-77-A5G3,Alive,,4570.0,Stage IIB,23171,male
+TCGA-98-A53I,Alive,,565.0,Stage IIA,23502,male
+TCGA-34-5241,Dead,515,515.0,Stage IB,29098,male
+TCGA-66-2755,Alive,,28.0,Stage IB,23348,male
+TCGA-63-5128,Dead,,,Stage IB,,male
+TCGA-58-8391,Alive,,2167.0,Stage IIIA,21102,female
+TCGA-63-A5ML,Alive,,1386.0,Stage IB,,male
+TCGA-18-3408,Dead,2304,,,29964,female
+TCGA-58-A46J,Alive,,2589.0,Stage IIB,23653,male
+TCGA-85-6798,Dead,195,,,21017,male
+TCGA-66-2787,Alive,,1217.0,Stage IA,21124,male
+TCGA-56-8083,Alive,,150.0,Stage IB,20696,male
+TCGA-33-AASL,Dead,826,,,21089,female
+TCGA-39-5024,Alive,,2510.0,Stage IIIA,23975,female
+TCGA-NC-A5HN,Alive,,1499.0,Stage IIA,28151,male
+TCGA-66-2788,Alive,,699.0,Stage IB,20637,male
+TCGA-60-2713,Alive,,,,24986,male
+TCGA-22-4599,Dead,1161,,Stage IB,26925,female
+TCGA-22-1016,Dead,822,,Stage IB,24078,male
+TCGA-77-A5G1,Alive,,4026.0,Stage IIIA,27555,male
+TCGA-51-4081,Alive,,911.0,Stage IIB,20261,male
+TCGA-46-3765,Alive,,405.0,Stage IA,21762,female
+TCGA-22-5482,Dead,357,,Stage IB,29657,male
+TCGA-85-8354,Alive,,995.0,Stage IB,19692,male
+TCGA-77-6845,Dead,708,,Stage IIB,25321,male
+TCGA-39-5040,Dead,519,,,22232,male
+TCGA-37-4133,Alive,,238.0,Stage IIIA,23083,male
+TCGA-77-7139,Alive,,4261.0,Stage IIB,20632,male
+TCGA-77-8136,Dead,1189,,,27494,female
+TCGA-56-7822,Dead,532,,,28056,male
+TCGA-NC-A5HH,Alive,,37.0,Stage IA,19485,male
+TCGA-77-A5GF,Dead,840,840.0,Stage IIA,25654,male
+TCGA-58-A46M,Alive,,1072.0,Stage IIB,22592,male
+TCGA-77-7338,Dead,5,,Stage IB,23480,male
+TCGA-70-6722,Alive,,367.0,Stage IIIA,17328,male
+TCGA-33-4583,Dead,4601,4601.0,Stage IA,26799,male
+TCGA-63-A5MG,Alive,,2148.0,Stage IB,,male
+TCGA-63-A5M9,Alive,,0.0,Stage IIB,,female
+TCGA-63-7021,Alive,,,,,male
+TCGA-22-4604,Dead,399,,Stage IIA,26952,male
+TCGA-96-A4JL,Alive,,842.0,Stage IIA,28686,female
+TCGA-33-4582,Dead,3149,3149.0,Stage IA,20402,male
+TCGA-60-2723,Alive,,1092.0,Stage IB,27225,female
+TCGA-58-A46N,Alive,,,,19680,male
+TCGA-58-8386,Dead,1,,Stage IV,27455,male
+TCGA-58-8393,Alive,,1058.0,Stage IB,25132,female
+TCGA-85-8352,Dead,161,161.0,Stage IIIA,24788,male
+TCGA-70-6723,Alive,,375.0,Stage IIA,24035,male
+TCGA-66-2767,Alive,,61.0,Stage IIIB,22888,male

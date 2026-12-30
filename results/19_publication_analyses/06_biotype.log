@@ -1,0 +1,28 @@
+v22 genes: 15900 
+biotype matched: 863 of 912 | CPTAC matched: 905 
+
+           antisense              lincRNA       sense_intronic 
+                 376                  362                   65 
+                <NA> processed_transcript    sense_overlapping 
+                  49                   37                   19 
+                 TEC 
+                   4 
+                biotype     n tcga_median cptac_median ratio_median
+                 <char> <int>       <num>        <num>        <num>
+1:            antisense   376     0.44505     1.840325     3.381430
+2:              lincRNA   362     0.29060     0.867675     2.465061
+3:       sense_intronic    65     1.16370     5.023900     4.568256
+4:                 <NA>    49     0.23910     0.968700     4.324603
+5: processed_transcript    37     0.45100     2.129900     3.216047
+6:    sense_overlapping    19     0.16000     0.678200     3.798700
+7:                  TEC     4     4.15020     5.870000     6.641670
+   pct_below1_tcga pct_below1_cptac
+             <num>            <num>
+1:        68.35106         34.30851
+2:        71.54696         53.86740
+3:        43.07692         15.38462
+4:        75.51020         50.00000
+5:        62.16216         32.43243
+6:        73.68421         57.89474
+7:        50.00000          0.00000
+EXIT=0

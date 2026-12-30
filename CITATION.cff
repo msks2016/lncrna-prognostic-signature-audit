@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archived release (DOI below) and the associated manuscript."
+title: "Code and data for: Measurability and out-of-sample replication of published long noncoding RNA prognostic signatures in lung adenocarcinoma"
+type: software
+authors:
+  - family-names: "[Family name]"
+    given-names: "[Given name]"
+    affiliation: "[Department], [Institution], [City], [Country]"
+    orcid: "https://orcid.org/[ORCID]"
+  - family-names: "[Family name]"
+    given-names: "[Given name]"
+    affiliation: "[Department], [Institution], [City], [Country]"
+version: "1.0.0"
+doi: "[INSERT ZENODO DOI HERE]"
+repository-code: "https://github.com/msks2016/lncrna-prognostic-signature-audit"
+date-released: "2026-12-30"
+license: MIT
+url: "[INSERT ZENODO URL HERE]"
+keywords:
+  - long noncoding RNA
+  - lung adenocarcinoma
+  - prognostic signature
+  - reproducibility
+  - external validation
+  - transcript abundance
+  - survival analysis
+  - benchmark
+  - TCGA-LUAD
+  - CPTAC-3
+  - GSE81089
+abstract: >-
+  Analysis code and derived data for a three-cohort audit and out-of-sample
+  benchmark of 243 published lung adenocarcinoma lncRNA prognostic signatures.
+  The deposit contains the R pipeline (release/), derived tables (results/),
+  30 supplementary tables (supplementary/), and a reconciliation report
+  (reconciliation/).

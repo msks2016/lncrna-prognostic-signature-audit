@@ -1,0 +1,11 @@
+block,level,metric,estimate_pct,ci_naive_95,ci_clustered,ci_twoway,ci_bca,detail
+clustering,use,share of uses below 1 TPM,58.8,56.7-60.9,52.7-64.8,53.2-64.7,54.4-63.6,"n=2,105 uses; 912 lncRNAs; 2,000 replicates"
+clustering,use,share replicating cleanly (status 6),9.5,8.3-10.8,3.9-15.6,,-,"report as 4-16%, not ~10%"
+clustering,signature,testable in all three cohorts,25.2,20.2-31.0,,,,"61 of 242; Wilson"
+clustering,signature,beat 95% of random sets (all),27.9,18.2-40.2,,,,"17 of 61; Wilson"
+clustering,signature,beat 95% of random sets (full-text verified only),22.2,9.0-45.2,,,,"4 of 18; Wilson; overlaps the 27.9% interval"
+threshold,use,uses below 0.1 TPM,19.2,17.5-20.8,16.7-21.9,,,"402 of 2,101 uses with a TPM value"
+threshold,use,uses below 0.5 TPM,44.1,42.0-46.2,40.1-48.3,,,"925 of 2,101"
+threshold,use,uses below 1 TPM,58.7,56.6-60.8,54.3-63.3,,,"1,231 of 2,101; 4 uses lack a TPM value"
+threshold,use,uses below 5 TPM,94.3,93.3-95.3,92.7-96.2,,,"1,979 of 2,101"
+definition,use,TPM definition,,,,"","","TCGA-LUAD STAR tpm_unstranded, GENCODE v36; per-lncRNA summary = median across primary tumours"

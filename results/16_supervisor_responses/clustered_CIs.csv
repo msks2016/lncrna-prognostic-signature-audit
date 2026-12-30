@@ -1,0 +1,3 @@
+metric,point,n,naive_lo,naive_hi,cluster_lo,cluster_hi,deff
+uses below 1 TPM,58.81,2105,56.71,60.91,52.73,64.77,2.86
+uses replicating cleanly (status 6),9.55,2105,8.29,10.8,3.94,15.59,4.64

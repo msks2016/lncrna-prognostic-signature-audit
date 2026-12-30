@@ -1,0 +1,2 @@
+"miRNA","n_pairs","median_normal","median_tumor","median_paired_log2_diff","pairs_higher_in_tumor","paired_wilcoxon_p","n_tumor_all","n_normal_all","unpaired_wilcoxon_p"
+"hsa-mir-135b",46,2.82119589299345,5.13775519441723,2.04460529925582,41,2.23524708520273e-07,513,46,2.56425005987973e-22

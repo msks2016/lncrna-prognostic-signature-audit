@@ -1,0 +1,133 @@
+file,token,context
+title_and_abstract_v2.md,0.0015,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+UPDATE_FOR_SUPERVISOR_30Nov.md,0.018,"**On the odds ratios.** Your instinct is right that this is the bigger exposure, and the t"
+UPDATE_FOR_SUPERVISOR_30Nov.md,0.018,"| Permutation p for that association | 0.018 (10,000 permutations) | run 30 Nov |"
+Manuscript_Methods_additions.md,0.027,> **Dependence between observations.** An lncRNA can appear in several signatures and a si
+UPDATE_FOR_SUPERVISOR_30Nov.md,0.027,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+Manuscript_Methods_additions.md,0.05,"| ""cleanly"" (undefined) | ""all three cohorts in the same direction with p < 0.05 and no he"
+UPDATE_FOR_SUPERVISOR_30Nov.md,0.05,"**On the odds ratios.** Your instinct is right that this is the bigger exposure, and the t"
+UPDATE_FOR_SUPERVISOR_30Nov.md,0.05,"| External-validation OR, leave-one-out | all fits p < 0.05, OR 5.3–11.2 | run 30 Nov |"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,0.11,| 5 | Choose lncRNAs by a written rule across TPM bands | **Adopt — this is his best comme
+SUPERVISOR_COMMENTS_ASSESSMENT.md,0.56,"| 10 | Fallback: 6-8 lncRNAs, 3 normalisers | **Adopt as contingency, resist as default** "
+SUPERVISOR_COMMENTS_ASSESSMENT.md,026355.2,"| 6 | The question is detection rate by TPM band | **Adopt** | Correct, and it matches wha"
+title_and_abstract_v2.md,076,"**Methods.** We searched PubMed, Scopus and Web of Science (1,076 records), screened 429 f"
+UPDATE_FOR_SUPERVISOR_30Nov.md,10.8,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+UPDATE_FOR_SUPERVISOR_30Nov.md,10.8,"| Clean replication, naive vs clustered | 9.5% (8.3–10.8) vs 9.5% (3.9–15.6) | S17 |"
+title_and_abstract_v2.md,100,"| 2 | An audit of 243 published LUAD lncRNA prognostic signatures: better than random, rar"
+title_and_abstract_v2.md,104,| 3 | Auditing 243 lung adenocarcinoma lncRNA prognostic signatures across three cohorts: 
+Manuscript_Methods_additions.md,105,> **Dependence between observations.** An lncRNA can appear in several signatures and a si
+Manuscript_Methods_additions.md,105,"Every figure in this document is generated from `results/NUMBERS.csv` (24 metrics, SHA-256"
+title_and_abstract_v2.md,105,"**Methods.** We searched PubMed, Scopus and Web of Science (1,076 records), screened 429 f"
+title_and_abstract_v2.md,105,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+SUPERVISOR_COMMENTS_ASSESSMENT.md,105,"| Uses below 1 TPM | **58.8%** (2,105 uses) | **59.4%** (903 uses) |"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,11,"| 11 | Random null matched on gene count and expression, lncRNA-only | **Already done — te"
+UPDATE_FOR_SUPERVISOR_30Nov.md,11.2,"**On the odds ratios.** Your instinct is right that this is the bigger exposure, and the t"
+UPDATE_FOR_SUPERVISOR_30Nov.md,11.2,"| External-validation OR, leave-one-out | all fits p < 0.05, OR 5.3–11.2 | run 30 Nov |"
+title_and_abstract_v2.md,115,"| 2 | An audit of 243 published LUAD lncRNA prognostic signatures: better than random, rar"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,12.7,| 5 | Choose lncRNAs by a written rule across TPM bands | **Adopt — this is his best comme
+UPDATE_FOR_SUPERVISOR_30Nov.md,12.9,"**On the odds ratios.** Your instinct is right that this is the bigger exposure, and the t"
+UPDATE_FOR_SUPERVISOR_30Nov.md,12.9,"1. Fix the definition of ""external validation"" in the Methods (public LUAD only vs any ext"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,1299,"| 6 | The question is detection rate by TPM band | **Adopt** | Correct, and it matches wha"
+UPDATE_FOR_SUPERVISOR_30Nov.md,13,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+SUPERVISOR_COMMENTS_ASSESSMENT.md,13,"| 13 | Clustered or mixed models, because signatures share lncRNAs | **Adopt — done, and i"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,13,### (13) Cluster-robust intervals
+title_and_abstract_v2.md,14,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+SUPERVISOR_COMMENTS_ASSESSMENT.md,14,"| 14 | Score reporting quality against REMARK/TRIPOD instead of the ad-hoc 6 | **Adopt, mo"
+title_and_abstract_v2.md,15,**Numbers:** all from `RESULTS_MASTER.md` §1c and `supplementary/S15-S17`.
+title_and_abstract_v2.md,15,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+SUPERVISOR_COMMENTS_ASSESSMENT.md,15,"| 15 | Public repo with DOI, signature dictionary and primer table | **Adopt** | Code rele"
+Manuscript_Methods_additions.md,17,"Every figure in this document is generated from `results/NUMBERS.csv` (24 metrics, SHA-256"
+title_and_abstract_v2.md,17,**Numbers:** all from `RESULTS_MASTER.md` §1c and `supplementary/S15-S17`.
+UPDATE_FOR_SUPERVISOR_30Nov.md,17,"**On the full-text sensitivity (12).** Run, and it splits exactly as you predicted. The me"
+UPDATE_FOR_SUPERVISOR_30Nov.md,17,"| Below 1 TPM, all signatures | 58.8% (cluster 52.7–64.8) | S17 |"
+UPDATE_FOR_SUPERVISOR_30Nov.md,17,"| Beat random, all / full-text | 27.9% (18.2–40.2) / 22.2% (9.0–45.2) | S16, S17 |"
+UPDATE_FOR_SUPERVISOR_30Nov.md,17,"| Clean replication, naive vs clustered | 9.5% (8.3–10.8) vs 9.5% (3.9–15.6) | S17 |"
+UPDATE_FOR_SUPERVISOR_30Nov.md,17,"2. Add the TPM-threshold table and the two-way/BCa rows to S17, and one Methods paragraph "
+SUPERVISOR_COMMENTS_ASSESSMENT.md,17,| Signatures beating 95% of random sets | **27.9%** (17/61) | **22.2%** (4/18) |
+title_and_abstract_v2.md,182,"**Methods.** We searched PubMed, Scopus and Web of Science (1,076 records), screened 429 f"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,2.2,"| 13 | Clustered or mixed models, because signatures share lncRNAs | **Adopt — done, and i"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,2.2,"The naive interval is **2.2× too narrow**. The conclusion is unchanged, but every proporti"
+title_and_abstract_v2.md,205,"**Methods.** We searched PubMed, Scopus and Web of Science (1,076 records), screened 429 f"
+Manuscript_Methods_additions.md,212,| **Primary:** public external LUAD cohort | **S1** | 212 | 79.3% vs 55.8% | **2.95 (1.50-
+Manuscript_Methods_additions.md,256,"Every figure in this document is generated from `results/NUMBERS.csv` (24 metrics, SHA-256"
+title_and_abstract_v2.md,3.03,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+UPDATE_FOR_SUPERVISOR_30Nov.md,3.03,"**On the odds ratios.** Your instinct is right that this is the bigger exposure, and the t"
+title_and_abstract_v2.md,300,## 2. Abstract (300 words)
+UPDATE_FOR_SUPERVISOR_30Nov.md,319,"**On the full-text sensitivity (12).** Run, and it splits exactly as you predicted. The me"
+title_and_abstract_v2.md,429,"**Methods.** We searched PubMed, Scopus and Web of Science (1,076 records), screened 429 f"
+Manuscript_Methods_additions.md,47.7,"| ""47.7% from abstracts"" | ""50.8% (123/242) derived from the abstract"" | the 47.7% was fro"
+title_and_abstract_v2.md,48,"**Methods.** We searched PubMed, Scopus and Web of Science (1,076 records), screened 429 f"
+title_and_abstract_v2.md,48,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+UPDATE_FOR_SUPERVISOR_30Nov.md,48,"**On the full-text sensitivity (12).** Run, and it splits exactly as you predicted. The me"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,48,Note: only **89 of the 242** signatures have full-text-verified member lists (48% came fro
+UPDATE_FOR_SUPERVISOR_30Nov.md,5.3,"**On the odds ratios.** Your instinct is right that this is the bigger exposure, and the t"
+UPDATE_FOR_SUPERVISOR_30Nov.md,5.3,"| External-validation OR, leave-one-out | all fits p < 0.05, OR 5.3–11.2 | run 30 Nov |"
+UPDATE_FOR_SUPERVISOR_30Nov.md,5.6,"1. Fix the definition of ""external validation"" in the Methods (public LUAD only vs any ext"
+title_and_abstract_v2.md,503,"**Methods.** We searched PubMed, Scopus and Web of Science (1,076 records), screened 429 f"
+Manuscript_Methods_additions.md,52.7,> **Dependence between observations.** An lncRNA can appear in several signatures and a si
+title_and_abstract_v2.md,52.7,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+UPDATE_FOR_SUPERVISOR_30Nov.md,52.7,"| Below 1 TPM, all signatures | 58.8% (cluster 52.7–64.8) | S17 |"
+Manuscript_Methods_additions.md,53.2,> **Dependence between observations.** An lncRNA can appear in several signatures and a si
+UPDATE_FOR_SUPERVISOR_30Nov.md,53.2,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+UPDATE_FOR_SUPERVISOR_30Nov.md,53.2,| Two-way clustering (lncRNA and signature) | 53.2–64.7% | run 30 Nov |
+Manuscript_Methods_additions.md,54.4,> **Dependence between observations.** An lncRNA can appear in several signatures and a si
+UPDATE_FOR_SUPERVISOR_30Nov.md,54.4,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+UPDATE_FOR_SUPERVISOR_30Nov.md,54.4,| BCa interval | 54.4–63.6% | run 30 Nov |
+SUPERVISOR_COMMENTS_ASSESSMENT.md,549,"| 6 | The question is detection rate by TPM band | **Adopt** | Correct, and it matches wha"
+Manuscript_Methods_additions.md,55.6,> **Dependence between observations.** An lncRNA can appear in several signatures and a si
+UPDATE_FOR_SUPERVISOR_30Nov.md,55.6,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+Manuscript_Methods_additions.md,55.8,| **Primary:** public external LUAD cohort | **S1** | 212 | 79.3% vs 55.8% | **2.95 (1.50-
+Manuscript_Methods_additions.md,55.8,"**Wording to avoid:** ""authors who validated well were three times more likely to replicat"
+UPDATE_FOR_SUPERVISOR_30Nov.md,55.8,"**On the odds ratios.** Your instinct is right that this is the bigger exposure, and the t"
+title_and_abstract_v2.md,56,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+Manuscript_Methods_additions.md,57.5,| Primary definition | Main | 59 | 94.7% vs 57.5% | 9.18 (2.00-88.55) | 0.0026 |
+UPDATE_FOR_SUPERVISOR_30Nov.md,58.7,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+UPDATE_FOR_SUPERVISOR_30Nov.md,58.7,"| TPM threshold sensitivity | <0.1: 19.2%, <0.5: 44.1%, <1: 58.7%, <5: 94.3% | run 30 Nov "
+UPDATE_FOR_SUPERVISOR_30Nov.md,584,"**On the odds ratios.** Your instinct is right that this is the bigger exposure, and the t"
+title_and_abstract_v2.md,59.4,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+UPDATE_FOR_SUPERVISOR_30Nov.md,59.4,"**On the full-text sensitivity (12).** Run, and it splits exactly as you predicted. The me"
+UPDATE_FOR_SUPERVISOR_30Nov.md,59.4,"| Below 1 TPM, full-text verified | 59.4% (903 uses) | S16 |"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,59.4,"| Uses below 1 TPM | **58.8%** (2,105 uses) | **59.4%** (903 uses) |"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,59.4,"> ""Thank you — I have adopted the audit framing, the 242/243 reconciliation, the TPM-band "
+Manuscript_Methods_additions.md,597300,"Every figure in this document is generated from `results/NUMBERS.csv` (24 metrics, SHA-256"
+Manuscript_Methods_additions.md,61.9,> **Dependence between observations.** An lncRNA can appear in several signatures and a si
+UPDATE_FOR_SUPERVISOR_30Nov.md,61.9,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+Manuscript_Methods_additions.md,63.6,> **Dependence between observations.** An lncRNA can appear in several signatures and a si
+UPDATE_FOR_SUPERVISOR_30Nov.md,63.6,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+UPDATE_FOR_SUPERVISOR_30Nov.md,63.6,| BCa interval | 54.4–63.6% | run 30 Nov |
+Manuscript_Methods_additions.md,64.7,> **Dependence between observations.** An lncRNA can appear in several signatures and a si
+UPDATE_FOR_SUPERVISOR_30Nov.md,64.7,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+UPDATE_FOR_SUPERVISOR_30Nov.md,64.7,| Two-way clustering (lncRNA and signature) | 53.2–64.7% | run 30 Nov |
+Manuscript_Methods_additions.md,64.8,> **Dependence between observations.** An lncRNA can appear in several signatures and a si
+title_and_abstract_v2.md,64.8,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+UPDATE_FOR_SUPERVISOR_30Nov.md,64.8,"| Below 1 TPM, all signatures | 58.8% (cluster 52.7–64.8) | S17 |"
+Manuscript_Methods_additions.md,6687,"Every figure in this document is generated from `results/NUMBERS.csv` (24 metrics, SHA-256"
+Manuscript_Methods_additions.md,7,"Every figure in this document is generated from `results/NUMBERS.csv` (24 metrics, SHA-256"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,7,| 7 | Tumour with matched normal | **Adopt** | Already the plan. |
+SUPERVISOR_COMMENTS_ASSESSMENT.md,70,"**About 70% of the comments are worth adopting, and none of them is wrong.** But several a"
+title_and_abstract_v2.md,79,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+Manuscript_Methods_additions.md,79.3,| **Primary:** public external LUAD cohort | **S1** | 212 | 79.3% vs 55.8% | **2.95 (1.50-
+Manuscript_Methods_additions.md,79.3,"**Wording to avoid:** ""authors who validated well were three times more likely to replicat"
+UPDATE_FOR_SUPERVISOR_30Nov.md,79.3,"**On the odds ratios.** Your instinct is right that this is the bigger exposure, and the t"
+Manuscript_Methods_additions.md,8,> **Primary and exploratory analyses.** The primary analysis was Rule A (a member transcri
+Manuscript_Methods_additions.md,8,"Every figure in this document is generated from `results/NUMBERS.csv` (24 metrics, SHA-256"
+title_and_abstract_v2.md,8,> **Pre-specification and exploratory analyses.** The primary analysis (Rule A: a member t
+SUPERVISOR_COMMENTS_ASSESSMENT.md,8,"| 8 | Modest n can show detectability, not prognosis | **Adopt** | Correct and already in "
+SUPERVISOR_COMMENTS_ASSESSMENT.md,8,"| 10 | Fallback: 6-8 lncRNAs, 3 normalisers | **Adopt as contingency, resist as default** "
+SUPERVISOR_COMMENTS_ASSESSMENT.md,8,**2. Do not scale the panel down to 6-8 lncRNAs unless the deadline forces it.** The whole
+UPDATE_FOR_SUPERVISOR_30Nov.md,8.3,**On clustering (13).** Adopted as the primary reporting: every proportion now carries a c
+UPDATE_FOR_SUPERVISOR_30Nov.md,8.3,"| Clean replication, naive vs clustered | 9.5% (8.3–10.8) vs 9.5% (3.9–15.6) | S17 |"
+Manuscript_Methods_additions.md,81,"Every figure in this document is generated from `results/NUMBERS.csv` (24 metrics, SHA-256"
+Manuscript_Methods_additions.md,81089,> *(i) Public external LUAD cohort (primary).* Free-text descriptions were parsed for GEO 
+title_and_abstract_v2.md,81089,"**Methods.** We searched PubMed, Scopus and Web of Science (1,076 records), screened 429 f"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,83,"| 6 | The question is detection rate by TPM band | **Adopt** | Correct, and it matches wha"
+Manuscript_Methods_additions.md,84,"Every figure in this document is generated from `results/NUMBERS.csv` (24 metrics, SHA-256"
+Manuscript_Methods_additions.md,89226,"Every figure in this document is generated from `results/NUMBERS.csv` (24 metrics, SHA-256"
+Manuscript_Methods_additions.md,90.0,| Sensitivity: text-mined flag | Main | 61 | 90.0% vs 61.0% | 4.79 (1.27-26.31) | 0.019 |
+UPDATE_FOR_SUPERVISOR_30Nov.md,903,"| Below 1 TPM, full-text verified | 59.4% (903 uses) | S16 |"
+SUPERVISOR_COMMENTS_ASSESSMENT.md,903,"| Uses below 1 TPM | **58.8%** (2,105 uses) | **59.4%** (903 uses) |"
+title_and_abstract_v2.md,94.4,"**Results.** Of 2,105 uses, **58.8% (95% CI 52.7–64.8) rest on transcripts below 1 TPM**, "
+Manuscript_Methods_additions.md,94.7,| Primary definition | Main | 59 | 94.7% vs 57.5% | 9.18 (2.00-88.55) | 0.0026 |
+Manuscript_Methods_additions.md,96,> **Primary and exploratory analyses.** The primary analysis was Rule A (a member transcri
+title_and_abstract_v2.md,96,> **Pre-specification and exploratory analyses.** The primary analysis (Rule A: a member t
+title_and_abstract_v2.md,97,| **1** | **An audit and open benchmark of 243 published lung adenocarcinoma lncRNA progno
