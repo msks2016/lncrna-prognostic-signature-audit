@@ -62,7 +62,7 @@ Code: MIT (see LICENSE). Data: as per the originating repositories; cite the ori
 resources.
 
 ## Contact
-[corresponding author email]
+Mohammad Shahinur Karim, mskarim@shu.edu.cn
 
 ## Citation
 Please cite the DOI above when using the code or data.
